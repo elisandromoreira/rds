@@ -1,0 +1,27 @@
+:root {
+  --rds-shadow-xs: 0 1px 4px rgba(0, 0, 0, 0.12);
+  --rds-shadow-sm: 0 4px 8px rgba(0, 0, 0, 0.16);
+  --rds-shadow-md: 0 6px 12px rgba(0, 0, 0, 0.2);
+  --rds-shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.24);
+  --rds-shadow-xl: 0 12px 20px rgba(0, 0, 0, 0.28);
+}
+
+.rds-shadow-xs {
+  box-shadow: var(--rds-shadow-xs);
+}
+
+.rds-shadow-sm {
+  box-shadow: var(--rds-shadow-sm);
+}
+
+.rds-shadow-md {
+  box-shadow: var(--rds-shadow-md);
+}
+
+.rds-shadow-lg {
+  box-shadow: var(--rds-shadow-lg);
+}
+
+.rds-shadow-xl {
+  box-shadow: var(--rds-shadow-xl);
+}

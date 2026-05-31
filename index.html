@@ -1,0 +1,2327 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Redwood-Inspired HTML/CSS Kit</title>
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/typography.css">
+    <link rel="stylesheet" href="css/effects.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/docs.css">
+  </head>
+  <body>
+    <div class="page-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <img src="assets/redwood/logo.svg" alt="Oracle">
+        </div>
+        <nav aria-label="Design system sections">
+          <ul class="nav-list">
+            <li><a href="#foundations">Foundations</a></li>
+            <li><a href="#typography">Typography</a></li>
+            <li><a href="#buttons">Buttons</a></li>
+            <li><a href="#forms">Forms</a></li>
+            <li><a href="#simple-components">Simple Components</a></li>
+            <li><a href="#navigation-layout">Navigation and Layout</a></li>
+            <li><a href="#lists-tables">Lists and Tables</a></li>
+            <li><a href="#overlays-feedback">Overlays and Feedback</a></li>
+            <li><a href="#advanced-components">Advanced Components</a></li>
+            <li><a href="#asset-patterns">Asset Patterns</a></li>
+            <li><a href="#usage">Usage</a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <main class="main">
+        <div class="rds-header-strip rds-header-strip--color" aria-hidden="true"></div>
+        <header class="rds-page-header hero">
+          <div class="hero__content">
+            <h1 class="rds-heading-2xl">Redwood-Inspired HTML/CSS Kit</h1>
+            <p class="rds-body-lg">
+              An unofficial, simplified HTML/CSS kit inspired by Oracle Redwood patterns and adapted from community Figma references.
+            </p>
+          </div>
+        </header>
+
+        <div class="content">
+          <section class="section" id="foundations">
+            <div class="section__header">
+              <div>
+                <h2 class="rds-heading-sm">Foundations</h2>
+              </div>
+              <p class="rds-body-sm">Semantic color tokens are resolved from Figma variables and exposed as CSS custom properties.</p>
+            </div>
+
+            <div class="foundation-stack">
+              <div class="grid grid--swatches">
+                <div class="rds-swatch">
+                  <span class="rds-swatch__color" style="background: var(--rds-color-text-primary)"></span>
+                  <span class="rds-swatch__body">
+                    <span class="rds-swatch__name rds-body-sm rds-semibold">Text Primary</span>
+                    <span class="rds-swatch__value rds-body-xs">--rds-color-text-primary</span>
+                  </span>
+                </div>
+                <div class="rds-swatch">
+                  <span class="rds-swatch__color" style="background: var(--rds-color-text-link)"></span>
+                  <span class="rds-swatch__body">
+                    <span class="rds-swatch__name rds-body-sm rds-semibold">Text Link</span>
+                    <span class="rds-swatch__value rds-body-xs">--rds-color-text-link</span>
+                  </span>
+                </div>
+                <div class="rds-swatch">
+                  <span class="rds-swatch__color" style="background: var(--rds-color-border-selected)"></span>
+                  <span class="rds-swatch__body">
+                    <span class="rds-swatch__name rds-body-sm rds-semibold">Selected Border</span>
+                    <span class="rds-swatch__value rds-body-xs">--rds-color-border-selected</span>
+                  </span>
+                </div>
+                <div class="rds-swatch">
+                  <span class="rds-swatch__color" style="background: var(--rds-color-surface-selected)"></span>
+                  <span class="rds-swatch__body">
+                    <span class="rds-swatch__name rds-body-sm rds-semibold">Selected Surface</span>
+                    <span class="rds-swatch__value rds-body-xs">--rds-color-surface-selected</span>
+                  </span>
+                </div>
+                <div class="rds-swatch">
+                  <span class="rds-swatch__color" style="background: var(--rds-light-surface-success-strong)"></span>
+                  <span class="rds-swatch__body">
+                    <span class="rds-swatch__name rds-body-sm rds-semibold">Success Strong</span>
+                    <span class="rds-swatch__value rds-body-xs">--rds-light-surface-success-strong</span>
+                  </span>
+                </div>
+                <div class="rds-swatch">
+                  <span class="rds-swatch__color" style="background: var(--rds-light-surface-warning-strong)"></span>
+                  <span class="rds-swatch__body">
+                    <span class="rds-swatch__name rds-body-sm rds-semibold">Warning Strong</span>
+                    <span class="rds-swatch__value rds-body-xs">--rds-light-surface-warning-strong</span>
+                  </span>
+                </div>
+                <div class="rds-swatch">
+                  <span class="rds-swatch__color" style="background: var(--rds-light-surface-info-strong)"></span>
+                  <span class="rds-swatch__body">
+                    <span class="rds-swatch__name rds-body-sm rds-semibold">Info Strong</span>
+                    <span class="rds-swatch__value rds-body-xs">--rds-light-surface-info-strong</span>
+                  </span>
+                </div>
+                <div class="rds-swatch">
+                  <span class="rds-swatch__color" style="background: var(--rds-light-surface-danger-strong)"></span>
+                  <span class="rds-swatch__body">
+                    <span class="rds-swatch__name rds-body-sm rds-semibold">Danger Strong</span>
+                    <span class="rds-swatch__value rds-body-xs">--rds-light-surface-danger-strong</span>
+                  </span>
+                </div>
+              </div>
+
+              <div class="token-panel">
+                <div class="token-panel__header">
+                  <h3 class="token-panel__title rds-heading-xs">Light Palettes</h3>
+                  <p class="token-panel__meta rds-body-xs">Expanded sample from the Figma Colors variables.</p>
+                </div>
+                <div class="token-ramp-grid">
+                  <div class="token-ramp-row">
+                    <span class="token-ramp-label"><strong class="rds-body-sm">Neutral</strong><code>light/palette/neutral</code></span>
+                    <span class="token-ramp token-ramp--neutral" aria-label="Light neutral palette">
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-light-palette-neutral-0)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-light-palette-neutral-10)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-light-palette-neutral-20)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-light-palette-neutral-30)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-light-palette-neutral-40)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-light-palette-neutral-50)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-light-palette-neutral-80)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-light-palette-neutral-100)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-light-palette-neutral-120)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-light-palette-neutral-160)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-light-palette-neutral-190)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-light-palette-neutral-200)"></span>
+                    </span>
+                  </div>
+                  <div class="token-ramp-row">
+                    <span class="token-ramp-label"><strong class="rds-body-sm">Brand</strong><code>light/palette/brand</code></span>
+                    <span class="token-ramp" aria-label="Light brand palette">
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-light-palette-brand-10)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-light-palette-brand-30)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-light-palette-brand-60)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-light-palette-brand-100)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-light-palette-brand-130)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-light-palette-brand-160)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-light-palette-brand-190)"></span>
+                    </span>
+                  </div>
+                  <div class="token-ramp-row">
+                    <span class="token-ramp-label"><strong class="rds-body-sm">Status</strong><code>success / warning / danger</code></span>
+                    <span class="token-ramp" aria-label="Light status palette">
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-light-palette-success-100)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-light-palette-success-60)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-light-palette-warning-100)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-light-palette-warning-60)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-light-palette-danger-100)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-light-palette-danger-60)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-light-palette-oracle-red)"></span>
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="token-panel" data-theme="dark">
+                <div class="token-panel__header">
+                  <h3 class="token-panel__title rds-heading-xs">Dark Palettes</h3>
+                  <p class="token-panel__meta rds-body-xs">Dark values remain separate tokens instead of color-inverted guesses.</p>
+                </div>
+                <div class="token-ramp-grid">
+                  <div class="token-ramp-row">
+                    <span class="token-ramp-label"><strong class="rds-body-sm">Neutral</strong><code>dark/palette/neutral</code></span>
+                    <span class="token-ramp token-ramp--neutral" aria-label="Dark neutral palette">
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-dark-palette-neutral-0)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-dark-palette-neutral-10)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-dark-palette-neutral-20)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-dark-palette-neutral-30)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-dark-palette-neutral-40)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-dark-palette-neutral-50)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-dark-palette-neutral-80)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-dark-palette-neutral-100)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-dark-palette-neutral-120)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-dark-palette-neutral-160)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-dark-palette-neutral-190)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-dark-palette-neutral-200)"></span>
+                    </span>
+                  </div>
+                  <div class="token-ramp-row">
+                    <span class="token-ramp-label"><strong class="rds-body-sm">Brand</strong><code>dark/palette/brand</code></span>
+                    <span class="token-ramp" aria-label="Dark brand palette">
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-dark-palette-brand-10)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-dark-palette-brand-30)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-dark-palette-brand-60)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-dark-palette-brand-100)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-dark-palette-brand-130)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-dark-palette-brand-160)"></span>
+                      <span class="token-ramp__swatch" style="--token-color: var(--rds-dark-palette-brand-190)"></span>
+                    </span>
+                  </div>
+                  <div class="token-ramp-row">
+                    <span class="token-ramp-label"><strong class="rds-body-sm">DVT</strong><code>dark/dvt/palette-qualitative</code></span>
+                    <span class="token-dot-row" aria-label="Dark DVT qualitative palette">
+                      <span class="token-dot" style="--token-color: var(--rds-dark-dvt-palette-qualitative-1)">1</span>
+                      <span class="token-dot" style="--token-color: var(--rds-dark-dvt-palette-qualitative-2)">2</span>
+                      <span class="token-dot" style="--token-color: var(--rds-dark-dvt-palette-qualitative-3)">3</span>
+                      <span class="token-dot" style="--token-color: var(--rds-dark-dvt-palette-qualitative-4)">4</span>
+                      <span class="token-dot" style="--token-color: var(--rds-dark-dvt-palette-qualitative-5)">5</span>
+                      <span class="token-dot" style="--token-color: var(--rds-dark-dvt-palette-qualitative-6)">6</span>
+                      <span class="token-dot" style="--token-color: var(--rds-dark-dvt-palette-qualitative-7)">7</span>
+                      <span class="token-dot" style="--token-color: var(--rds-dark-dvt-palette-qualitative-8)">8</span>
+                      <span class="token-dot" style="--token-color: var(--rds-dark-dvt-palette-qualitative-9)">9</span>
+                      <span class="token-dot" style="--token-color: var(--rds-dark-dvt-palette-qualitative-10)">10</span>
+                      <span class="token-dot" style="--token-color: var(--rds-dark-dvt-palette-qualitative-11)">11</span>
+                      <span class="token-dot" style="--token-color: var(--rds-dark-dvt-palette-qualitative-12)">12</span>
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="section" id="typography">
+            <div class="section__header">
+              <div>
+                <h2 class="rds-heading-sm">Typography</h2>
+              </div>
+              <p class="rds-body-sm">The Figma text styles map to utility classes using the local Oracle Sans font assets.</p>
+            </div>
+
+            <div>
+              <div class="type-row">
+                <code>.rds-heading-2xl</code>
+                <span class="rds-heading-2xl">Heading 2XL</span>
+              </div>
+              <div class="type-row">
+                <code>.rds-heading-md</code>
+                <span class="rds-heading-md">Heading MD</span>
+              </div>
+              <div class="type-row">
+                <code>.rds-subheading-xs</code>
+                <span class="rds-subheading-xs">Subheading XS</span>
+              </div>
+              <div class="type-row">
+                <code>.rds-body-md</code>
+                <span class="rds-body-md">Body MD Regular</span>
+              </div>
+              <div class="type-row">
+                <code>.rds-body-sm .rds-semibold</code>
+                <span class="rds-body-sm rds-semibold">Body SM SemiBold</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="section" id="buttons">
+            <div class="section__header">
+              <div>
+                <h2 class="rds-heading-sm">Buttons</h2>
+              </div>
+              <p class="rds-body-sm">The first component maps RDS Toolkit variants for style, state, size, and theme.</p>
+            </div>
+
+            <div class="button-matrix">
+              <div class="button-row">
+                <button class="rds-button">Solid</button>
+                <button class="rds-button rds-button--cta">CTA</button>
+                <button class="rds-button rds-button--outline">Outline</button>
+                <button class="rds-button rds-button--borderless">Borderless</button>
+                <button class="rds-button rds-button--ghost">Ghost</button>
+                <button class="rds-button rds-button--destructive">Destructive</button>
+                <button class="rds-button" disabled>Disabled</button>
+              </div>
+              <div class="button-row">
+                <button class="rds-button rds-button--lg">Large</button>
+                <button class="rds-button">Medium</button>
+                <button class="rds-button rds-button--sm">Small</button>
+                <button class="rds-button rds-button--xs">XS</button>
+              </div>
+              <div class="button-row">
+                <button class="rds-button rds-button--cta">
+                  <svg class="rds-button__icon" viewBox="0 0 16 16" aria-hidden="true">
+                    <path d="M8.75 2.75a.75.75 0 0 0-1.5 0v4.5h-4.5a.75.75 0 0 0 0 1.5h4.5v4.5a.75.75 0 0 0 1.5 0v-4.5h4.5a.75.75 0 0 0 0-1.5h-4.5z"></path>
+                  </svg>
+                  Create
+                </button>
+                <button class="rds-button rds-button--outline">
+                  Search
+                  <svg class="rds-button__icon" viewBox="0 0 16 16" aria-hidden="true">
+                    <path d="M7 2a5 5 0 1 0 3.16 8.88l2.48 2.48a.72.72 0 0 0 1.02-1.02l-2.48-2.48A5 5 0 0 0 7 2m0 1.5a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7"></path>
+                  </svg>
+                </button>
+                <button class="rds-button rds-button--icon-only" aria-label="Search">
+                  <svg class="rds-button__icon" viewBox="0 0 16 16" aria-hidden="true">
+                    <path d="M7 2a5 5 0 1 0 3.16 8.88l2.48 2.48a.72.72 0 0 0 1.02-1.02l-2.48-2.48A5 5 0 0 0 7 2m0 1.5a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7"></path>
+                  </svg>
+                </button>
+                <button class="rds-button rds-button--sm rds-button--icon-only" aria-label="Edit">
+                  <svg class="rds-button__icon" viewBox="0 0 16 16" aria-hidden="true">
+                    <path d="M11.78 1.72a2.05 2.05 0 0 1 2.9 2.9l-8.5 8.5a.75.75 0 0 1-.35.2l-3.1.84a.75.75 0 0 1-.92-.92l.84-3.1a.75.75 0 0 1 .2-.35zm1.84 1.06a.55.55 0 0 0-.78 0L4.05 11.57l-.3 1.12 1.12-.3 8.79-8.79a.55.55 0 0 0 0-.78z"></path>
+                  </svg>
+                </button>
+                <button class="rds-button rds-button--xs rds-button--icon-only" aria-label="Add">
+                  <svg class="rds-button__icon" viewBox="0 0 16 16" aria-hidden="true">
+                    <path d="M8.75 2.75a.75.75 0 0 0-1.5 0v4.5h-4.5a.75.75 0 0 0 0 1.5h4.5v4.5a.75.75 0 0 0 1.5 0v-4.5h4.5a.75.75 0 0 0 0-1.5h-4.5z"></path>
+                  </svg>
+                </button>
+              </div>
+              <div class="button-row">
+                <div class="rds-toggle-button-group" role="group" aria-label="View mode">
+                  <button class="rds-button rds-toggle-button" type="button" aria-pressed="true">List</button>
+                  <button class="rds-button rds-toggle-button" type="button" aria-pressed="false">Grid</button>
+                  <button class="rds-button rds-toggle-button" type="button" aria-pressed="false">Cards</button>
+                </div>
+                <div class="rds-toggle-button-group" role="group" aria-label="Density">
+                  <button class="rds-button rds-button--sm rds-toggle-button rds-button--icon-only" type="button" aria-pressed="true" aria-label="Compact">
+                    <svg class="rds-button__icon" viewBox="0 0 16 16" aria-hidden="true">
+                      <path d="M2.5 3.25h11a.75.75 0 0 1 0 1.5h-11a.75.75 0 0 1 0-1.5m0 4h11a.75.75 0 0 1 0 1.5h-11a.75.75 0 0 1 0-1.5m0 4h11a.75.75 0 0 1 0 1.5h-11a.75.75 0 0 1 0-1.5"></path>
+                    </svg>
+                  </button>
+                  <button class="rds-button rds-button--sm rds-toggle-button rds-button--icon-only" type="button" aria-pressed="false" aria-label="Comfortable">
+                    <svg class="rds-button__icon" viewBox="0 0 16 16" aria-hidden="true">
+                      <path d="M2 3.25A1.25 1.25 0 0 1 3.25 2h2A1.25 1.25 0 0 1 6.5 3.25v2A1.25 1.25 0 0 1 5.25 6.5h-2A1.25 1.25 0 0 1 2 5.25zm7.5 0A1.25 1.25 0 0 1 10.75 2h2A1.25 1.25 0 0 1 14 3.25v2a1.25 1.25 0 0 1-1.25 1.25h-2A1.25 1.25 0 0 1 9.5 5.25zM2 10.75A1.25 1.25 0 0 1 3.25 9.5h2a1.25 1.25 0 0 1 1.25 1.25v2A1.25 1.25 0 0 1 5.25 14h-2A1.25 1.25 0 0 1 2 12.75zm7.5 0a1.25 1.25 0 0 1 1.25-1.25h2A1.25 1.25 0 0 1 14 10.75v2A1.25 1.25 0 0 1 12.75 14h-2a1.25 1.25 0 0 1-1.25-1.25z"></path>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+              <div class="theme-preview" data-theme="dark">
+                <div class="rds-body-sm rds-semibold">Dark theme</div>
+                <div class="button-row">
+                  <button class="rds-button">Solid</button>
+                  <button class="rds-button rds-button--cta">CTA</button>
+                  <button class="rds-button rds-button--outline">Outline</button>
+                  <button class="rds-button rds-button--borderless">Borderless</button>
+                  <button class="rds-button rds-button--ghost">Ghost</button>
+                  <button class="rds-button rds-button--destructive">Destructive</button>
+                  <button class="rds-button" disabled>Disabled</button>
+                  <button class="rds-button rds-button--icon-only" aria-label="Search">
+                    <svg class="rds-button__icon" viewBox="0 0 16 16" aria-hidden="true">
+                      <path d="M7 2a5 5 0 1 0 3.16 8.88l2.48 2.48a.72.72 0 0 0 1.02-1.02l-2.48-2.48A5 5 0 0 0 7 2m0 1.5a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7"></path>
+                    </svg>
+                  </button>
+                  <div class="rds-toggle-button-group" role="group" aria-label="Dark view mode">
+                    <button class="rds-button rds-toggle-button" type="button" aria-pressed="true">List</button>
+                    <button class="rds-button rds-toggle-button" type="button" aria-pressed="false">Grid</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="section" id="forms">
+            <div class="section__header">
+              <div>
+                <h2 class="rds-heading-sm">Forms</h2>
+              </div>
+              <p class="rds-body-sm">Form controls cover labels, helper text, validation, disabled states, and dark theme surfaces.</p>
+            </div>
+
+            <div class="form-stack">
+              <div class="form-grid">
+                <label class="rds-field">
+                  <span class="rds-label">Service request <span class="rds-required" aria-hidden="true">*</span></span>
+                  <input class="rds-input" type="text" placeholder="Enter a request title" required>
+                  <span class="rds-helper-text">Use a short title that makes the work easy to scan.</span>
+                </label>
+
+                <label class="rds-field rds-field--error">
+                  <span class="rds-label">Contact email</span>
+                  <input class="rds-input" type="email" value="alex.example" aria-invalid="true">
+                  <span class="rds-helper-text">Enter a valid email address.</span>
+                </label>
+
+                <label class="rds-field">
+                  <span class="rds-label">Status</span>
+                  <details class="rds-selector" data-value="open">
+                    <summary class="rds-selector__summary" aria-haspopup="listbox">Open</summary>
+                    <div class="rds-selector__menu" role="listbox" aria-label="Status">
+                      <button class="rds-selector__option" type="button" role="option" data-value="open" aria-selected="true">Open</button>
+                      <button class="rds-selector__option" type="button" role="option" data-value="pending-customer" aria-selected="false">Pending customer</button>
+                      <button class="rds-selector__option" type="button" role="option" data-value="resolved" aria-selected="false">Resolved</button>
+                    </div>
+                  </details>
+                </label>
+
+                <label class="rds-field">
+                  <span class="rds-label">Disabled input</span>
+                  <input class="rds-input" type="text" value="Read only example" disabled>
+                </label>
+
+                <label class="rds-field">
+                  <span class="rds-label">Summary</span>
+                  <textarea class="rds-textarea" placeholder="Add request details"></textarea>
+                </label>
+
+                <label class="rds-field">
+                  <span class="rds-label">Attachment</span>
+                  <span class="rds-file-picker">
+                    <input class="rds-file-picker__input" type="file">
+                    <span class="rds-helper-text">PDF, PNG, or JPG up to 10 MB.</span>
+                  </span>
+                </label>
+              </div>
+
+              <div class="form-grid">
+                <fieldset class="rds-choice-group">
+                  <legend class="rds-label rds-choice-group__legend">Channels</legend>
+                  <label class="rds-choice">
+                    <input class="rds-choice__input" type="checkbox" checked>
+                    <span class="rds-choice__label">Email</span>
+                  </label>
+                  <label class="rds-choice">
+                    <input class="rds-choice__input" type="checkbox">
+                    <span class="rds-choice__label">SMS</span>
+                  </label>
+                  <label class="rds-choice">
+                    <input class="rds-choice__input" type="checkbox" disabled>
+                    <span class="rds-choice__label">Push disabled</span>
+                  </label>
+                </fieldset>
+
+                <fieldset class="rds-choice-group">
+                  <legend class="rds-label rds-choice-group__legend">Priority</legend>
+                  <label class="rds-choice">
+                    <input class="rds-choice__input" type="radio" name="demo-priority" checked>
+                    <span class="rds-choice__label">Standard</span>
+                  </label>
+                  <label class="rds-choice">
+                    <input class="rds-choice__input" type="radio" name="demo-priority">
+                    <span class="rds-choice__label">High</span>
+                  </label>
+                  <label class="rds-choice">
+                    <input class="rds-choice__input" type="radio" name="demo-priority" disabled>
+                    <span class="rds-choice__label">Escalated disabled</span>
+                  </label>
+                </fieldset>
+
+                <div class="form-stack">
+                  <label class="rds-switch">
+                    <input class="rds-switch__input" type="checkbox" role="switch" checked>
+                    <span class="rds-switch__label">Available for assignment</span>
+                  </label>
+                  <label class="rds-switch">
+                    <input class="rds-switch__input" type="checkbox" role="switch">
+                    <span class="rds-switch__label">Send automatic updates</span>
+                  </label>
+                  <label class="rds-switch">
+                    <input class="rds-switch__input" type="checkbox" role="switch" disabled>
+                    <span class="rds-switch__label">Archived disabled</span>
+                  </label>
+                </div>
+
+                <label class="rds-field rds-slider">
+                  <span class="rds-label">Satisfaction score</span>
+                  <input class="rds-slider__input" type="range" min="0" max="100" value="72">
+                  <span class="rds-helper-text">72 out of 100</span>
+                </label>
+              </div>
+
+              <div class="theme-preview" data-theme="dark">
+                <div class="rds-body-sm rds-semibold">Dark theme</div>
+                <div class="form-grid">
+                  <label class="rds-field">
+                    <span class="rds-label">Request owner</span>
+                    <input class="rds-input" type="text" value="Jordan Lee">
+                  </label>
+                  <label class="rds-field">
+                    <span class="rds-label">Queue</span>
+                    <details class="rds-selector" data-value="support-operations">
+                      <summary class="rds-selector__summary" aria-haspopup="listbox">Support operations</summary>
+                      <div class="rds-selector__menu" role="listbox" aria-label="Queue">
+                        <button class="rds-selector__option" type="button" role="option" data-value="support-operations" aria-selected="true">Support operations</button>
+                        <button class="rds-selector__option" type="button" role="option" data-value="field-service" aria-selected="false">Field service</button>
+                      </div>
+                    </details>
+                  </label>
+                  <label class="rds-choice">
+                    <input class="rds-choice__input" type="checkbox" checked>
+                    <span class="rds-choice__label">Escalation enabled</span>
+                  </label>
+                  <label class="rds-switch">
+                    <input class="rds-switch__input" type="checkbox" role="switch" checked>
+                    <span class="rds-switch__label">Online</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="section" id="simple-components">
+            <div class="section__header">
+              <div>
+                <h2 class="rds-heading-sm">Simple Components</h2>
+              </div>
+              <p class="rds-body-sm">Cards, badges, avatars, chips, banners, tooltips, and empty states create the reusable surface layer for larger patterns.</p>
+            </div>
+
+            <div class="component-grid">
+              <article class="rds-card rds-card--interactive">
+                <div class="rds-card__header">
+                  <div>
+                    <h3 class="rds-card__title">Service request health</h3>
+                    <p class="rds-card__meta">Updated 12 minutes ago</p>
+                  </div>
+                  <span class="rds-badge rds-badge--success">On track</span>
+                </div>
+                <p class="rds-card__body">Open requests are within the expected response window for the support operations queue.</p>
+                <div class="rds-card__footer">
+                  <span class="rds-chip rds-chip--skill">Support</span>
+                  <span class="rds-chip rds-chip--skill">Operations</span>
+                </div>
+              </article>
+
+              <article class="rds-card">
+                <div class="rds-card__header">
+                  <div>
+                    <h3 class="rds-card__title">Assigned team</h3>
+                    <p class="rds-card__meta">4 active members</p>
+                  </div>
+                </div>
+                <div class="avatar-row">
+                  <span class="rds-avatar rds-avatar--lg rds-avatar--texture">JL</span>
+                  <span class="rds-avatar">AM</span>
+                  <span class="rds-avatar rds-avatar--sm">RS</span>
+                </div>
+                <div class="inline-demo">
+                  <span class="rds-chip rds-chip--smart"><span class="rds-chip__icon">AI</span> Suggested owner</span>
+                  <span class="rds-chip">Field service</span>
+                </div>
+              </article>
+            </div>
+
+            <div class="inline-demo">
+              <span class="rds-badge">Neutral</span>
+              <span class="rds-badge rds-badge--info">Info</span>
+              <span class="rds-badge rds-badge--success">Success</span>
+              <span class="rds-badge rds-badge--warning">Warning</span>
+              <span class="rds-badge rds-badge--danger">Danger</span>
+              <span class="rds-tooltip">
+                <button class="rds-button rds-button--sm" type="button">Tooltip</button>
+                <span class="rds-tooltip__content" role="tooltip">Contextual helper text</span>
+              </span>
+            </div>
+
+            <div class="component-grid">
+              <div class="rds-message-banner">
+                <span class="rds-message-banner__icon" aria-hidden="true">i</span>
+                <div>
+                  <p class="rds-message-banner__title">Profile recommendations available</p>
+                  <p class="rds-message-banner__body">Review suggested updates before publishing this configuration.</p>
+                </div>
+              </div>
+
+              <div class="rds-message-banner rds-message-banner--warning">
+                <span class="rds-message-banner__icon" aria-hidden="true">!</span>
+                <div>
+                  <p class="rds-message-banner__title">Rule evaluation incomplete</p>
+                  <p class="rds-message-banner__body">Some dependent values are missing from the current preview context.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="rds-empty-state">
+              <span class="rds-empty-state__icon" aria-hidden="true">
+                <svg class="rds-icon" viewBox="0 0 16 16">
+                  <path fill="currentColor" d="M3 2.75A1.75 1.75 0 0 1 4.75 1h6.5A1.75 1.75 0 0 1 13 2.75v10.5A1.75 1.75 0 0 1 11.25 15h-6.5A1.75 1.75 0 0 1 3 13.25zm1.75-.25a.25.25 0 0 0-.25.25v10.5c0 .14.11.25.25.25h6.5c.14 0 .25-.11.25-.25V2.75a.25.25 0 0 0-.25-.25zM6 5.25a.75.75 0 0 1 .75-.75h2.5a.75.75 0 0 1 0 1.5h-2.5A.75.75 0 0 1 6 5.25m0 3A.75.75 0 0 1 6.75 7.5h2.5a.75.75 0 0 1 0 1.5h-2.5A.75.75 0 0 1 6 8.25"></path>
+                </svg>
+              </span>
+              <h3 class="rds-empty-state__title">No service requests yet</h3>
+              <p class="rds-empty-state__body">When requests match the current filters, they will appear here.</p>
+              <button class="rds-button rds-button--cta" type="button">Create request</button>
+            </div>
+
+            <div class="theme-preview" data-theme="dark">
+              <div class="rds-body-sm rds-semibold">Dark theme</div>
+              <div class="component-grid">
+                <article class="rds-card">
+                  <div class="rds-card__header">
+                    <div>
+                      <h3 class="rds-card__title">Dark card</h3>
+                      <p class="rds-card__meta">Same component tokens</p>
+                    </div>
+                    <span class="rds-badge rds-badge--info">Info</span>
+                  </div>
+                  <p class="rds-card__body">The simple component layer resolves semantic colors inside a dark theme container.</p>
+                </article>
+                <div class="rds-message-banner rds-message-banner--success">
+                  <span class="rds-message-banner__icon" aria-hidden="true">i</span>
+                  <div>
+                    <p class="rds-message-banner__title">Saved successfully</p>
+                    <p class="rds-message-banner__body">The local preview is using dark theme tokens.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="section" id="navigation-layout">
+            <div class="section__header">
+              <div>
+                <h2 class="rds-heading-sm">Navigation and Layout</h2>
+              </div>
+              <p class="rds-body-sm">Page headers, tabs, anchor navigation, and drawers provide the structural shell for application pages.</p>
+            </div>
+
+            <div class="layout-demo">
+              <div class="layout-preview">
+                <div class="rds-header-strip rds-header-strip--color" aria-hidden="true"></div>
+                <header class="rds-page-header rds-page-header--compact">
+                  <div class="rds-page-header__content">
+                    <p class="rds-page-header__eyebrow">Service operations</p>
+                    <h3 class="rds-page-header__title">Request workspace</h3>
+                    <p class="rds-page-header__body">Review queue health, assignments, and customer updates from a single operational view.</p>
+                    <div class="rds-page-header__actions">
+                      <button class="rds-button rds-button--cta" type="button">Create request</button>
+                      <button class="rds-button rds-button--outline" type="button">Export</button>
+                    </div>
+                  </div>
+                </header>
+              </div>
+
+              <nav class="rds-anchor-nav" aria-label="Workspace anchors">
+                <a class="rds-anchor-nav__link" href="#navigation-layout" aria-current="page">Overview</a>
+                <a class="rds-anchor-nav__link" href="#forms">Forms</a>
+                <a class="rds-anchor-nav__link" href="#simple-components">Components</a>
+              </nav>
+
+              <div class="rds-tab-bar" role="tablist" aria-label="Request views">
+                <button class="rds-tab" type="button" role="tab" aria-selected="true">Summary</button>
+                <button class="rds-tab" type="button" role="tab" aria-selected="false">Activity</button>
+                <button class="rds-tab" type="button" role="tab" aria-selected="false">Attachments</button>
+                <button class="rds-tab" type="button" role="tab" aria-selected="false" aria-disabled="true">Audit</button>
+              </div>
+
+              <div class="rds-foldout-layout">
+                <nav class="rds-app-nav" aria-label="Application navigation">
+                  <div class="rds-app-nav__section">
+                    <p class="rds-app-nav__label">Workspace</p>
+                    <a class="rds-app-nav__link" href="#navigation-layout" aria-current="page">
+                      <span class="rds-app-nav__icon" aria-hidden="true">
+                        <svg class="rds-icon" viewBox="0 0 16 16">
+                          <path fill="currentColor" d="M2.5 3.75A1.25 1.25 0 0 1 3.75 2.5h8.5a1.25 1.25 0 0 1 1.25 1.25v8.5a1.25 1.25 0 0 1-1.25 1.25h-8.5a1.25 1.25 0 0 1-1.25-1.25zm1.5.25v8h8V4z"></path>
+                        </svg>
+                      </span>
+                      Overview
+                    </a>
+                    <a class="rds-app-nav__link" href="#forms">
+                      <span class="rds-app-nav__icon" aria-hidden="true">
+                        <svg class="rds-icon" viewBox="0 0 16 16">
+                          <path fill="currentColor" d="M4 2.5h8A1.5 1.5 0 0 1 13.5 4v8a1.5 1.5 0 0 1-1.5 1.5H4A1.5 1.5 0 0 1 2.5 12V4A1.5 1.5 0 0 1 4 2.5m0 1.5v8h8V4zm1.75 1.25h4.5a.75.75 0 0 1 0 1.5h-4.5a.75.75 0 0 1 0-1.5m0 3h2.5a.75.75 0 0 1 0 1.5h-2.5a.75.75 0 0 1 0-1.5"></path>
+                        </svg>
+                      </span>
+                      Requests
+                      <span class="rds-app-nav__meta">24</span>
+                    </a>
+                    <a class="rds-app-nav__link" href="#simple-components">
+                      <span class="rds-app-nav__icon" aria-hidden="true">
+                        <svg class="rds-icon" viewBox="0 0 16 16">
+                          <path fill="currentColor" d="M3 10.5a1 1 0 0 1 1-1h1.25a1 1 0 0 1 1 1V13a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1zm3.75-6a1 1 0 0 1 1-1H9a1 1 0 0 1 1 1V13a1 1 0 0 1-1 1H7.75a1 1 0 0 1-1-1zm3.75 3a1 1 0 0 1 1-1H12.75a1 1 0 0 1 1 1V13a1 1 0 0 1-1 1H11.5a1 1 0 0 1-1-1z"></path>
+                        </svg>
+                      </span>
+                      Analytics
+                    </a>
+                  </div>
+                  <div class="rds-app-nav__section">
+                    <p class="rds-app-nav__label">Admin</p>
+                    <a class="rds-app-nav__link" href="#navigation-layout" aria-disabled="true">
+                      <span class="rds-app-nav__icon" aria-hidden="true">
+                        <svg class="rds-icon" viewBox="0 0 16 16">
+                          <path fill="currentColor" d="M8 2.5a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11m0 1.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8m0 1.75a2.25 2.25 0 1 0 0 4.5 2.25 2.25 0 0 0 0-4.5"></path>
+                        </svg>
+                      </span>
+                      Settings
+                    </a>
+                  </div>
+                </nav>
+                <div class="rds-foldout-layout__content">
+                  <section class="rds-section">
+                    <div class="rds-section__header">
+                      <div>
+                        <h3 class="rds-section__title">Queue performance</h3>
+                        <p class="rds-section__body">Sections group related operational content with optional actions.</p>
+                      </div>
+                      <div class="rds-section__actions">
+                        <button class="rds-button rds-button--outline" type="button">Refresh</button>
+                        <button class="rds-button rds-button--cta" type="button">Assign</button>
+                      </div>
+                    </div>
+                    <div class="component-grid">
+                      <article class="rds-card">
+                        <h4 class="rds-card__title">Open requests</h4>
+                        <p class="rds-card__body">24 active items across three service queues.</p>
+                      </article>
+                      <article class="rds-card">
+                        <h4 class="rds-card__title">Response target</h4>
+                        <p class="rds-card__body">91% of requests remain inside the current SLA window.</p>
+                      </article>
+                    </div>
+                  </section>
+
+                  <section class="rds-collection" aria-labelledby="request-collection-title">
+                    <div class="rds-collection__toolbar">
+                      <div>
+                        <h3 class="rds-collection__title" id="request-collection-title">Open requests</h3>
+                        <p class="rds-collection__meta">3 items sorted by priority</p>
+                      </div>
+                      <div class="rds-collection__actions">
+                        <button class="rds-button rds-button--sm rds-button--outline" type="button">Filter</button>
+                        <button class="rds-button rds-button--sm rds-button--borderless" type="button">View</button>
+                      </div>
+                    </div>
+                    <div class="rds-collection__body">
+                      <article class="rds-collection__row" aria-selected="true">
+                        <div>
+                          <h4 class="rds-collection__row-title">Printer unavailable</h4>
+                          <p class="rds-collection__row-detail">High priority · Facilities · Updated 8 minutes ago</p>
+                        </div>
+                        <span class="rds-badge rds-badge--warning">Pending</span>
+                      </article>
+                      <article class="rds-collection__row">
+                        <div>
+                          <h4 class="rds-collection__row-title">Account access review</h4>
+                          <p class="rds-collection__row-detail">Standard · Security · Updated 24 minutes ago</p>
+                        </div>
+                        <span class="rds-badge rds-badge--info">Open</span>
+                      </article>
+                      <article class="rds-collection__row">
+                        <div>
+                          <h4 class="rds-collection__row-title">Contract renewal question</h4>
+                          <p class="rds-collection__row-detail">Standard · Customer success · Updated 1 hour ago</p>
+                        </div>
+                        <span class="rds-badge rds-badge--success">Assigned</span>
+                      </article>
+                    </div>
+                  </section>
+                </div>
+              </div>
+
+              <div class="rds-drawer-shell">
+                <div class="rds-drawer-shell__content">
+                  <h3 class="rds-card__title">Workspace content</h3>
+                  <p class="rds-card__body">This area represents the page body while the drawer is pinned to the end side of the layout.</p>
+                  <div class="rds-message-banner">
+                    <span class="rds-message-banner__icon" aria-hidden="true">i</span>
+                    <div>
+                      <p class="rds-message-banner__title">Drawer preview</p>
+                      <p class="rds-message-banner__body">The drawer uses semantic surfaces and can be composed as a static panel or overlay shell.</p>
+                    </div>
+                  </div>
+                </div>
+                <aside class="rds-drawer" aria-label="Request details">
+                  <div class="rds-drawer__header">
+                    <h3 class="rds-drawer__title">Request details</h3>
+                    <button class="rds-button rds-button--sm rds-button--icon-only rds-button--borderless" type="button" aria-label="Close drawer">
+                      <svg class="rds-button__icon" viewBox="0 0 16 16" aria-hidden="true">
+                        <path d="M4.28 3.22 8 6.94l3.72-3.72a.75.75 0 1 1 1.06 1.06L9.06 8l3.72 3.72a.75.75 0 1 1-1.06 1.06L8 9.06l-3.72 3.72a.75.75 0 0 1-1.06-1.06L6.94 8 3.22 4.28a.75.75 0 0 1 1.06-1.06"></path>
+                      </svg>
+                    </button>
+                  </div>
+                  <div class="rds-drawer__body">
+                    <label class="rds-field">
+                      <span class="rds-label">Owner</span>
+                      <input class="rds-input" type="text" value="Jordan Lee">
+                    </label>
+                    <label class="rds-field">
+                      <span class="rds-label">Queue</span>
+                      <input class="rds-input" type="text" value="Support operations">
+                    </label>
+                  </div>
+                  <div class="rds-drawer__footer">
+                    <button class="rds-button rds-button--borderless" type="button">Cancel</button>
+                    <button class="rds-button rds-button--cta" type="button">Save</button>
+                  </div>
+                </aside>
+              </div>
+            </div>
+          </section>
+
+          <section class="section" id="lists-tables">
+            <div class="section__header">
+              <div>
+                <h2 class="rds-heading-sm">Lists and Tables</h2>
+              </div>
+              <p class="rds-body-sm">Dense operational data patterns cover table rows, editable-grid style cells, and list items with selectable states.</p>
+            </div>
+
+            <div class="layout-demo">
+              <section class="rds-collection" aria-labelledby="table-demo-title">
+                <div class="rds-collection__toolbar">
+                  <div>
+                    <h3 class="rds-collection__title" id="table-demo-title">Service requests</h3>
+                    <p class="rds-collection__meta">Table rows include hover, selected, disabled, numeric, badge, link, and action cells.</p>
+                  </div>
+                  <div class="rds-collection__actions">
+                    <button class="rds-button rds-button--sm rds-button--outline" type="button">Columns</button>
+                    <button class="rds-button rds-button--sm rds-button--cta" type="button">Create</button>
+                  </div>
+                </div>
+                <div class="rds-table-wrap">
+                  <table class="rds-table">
+                    <thead>
+                      <tr>
+                        <th scope="col">
+                          <span class="rds-table__header-action">
+                            Request
+                            <svg class="rds-icon rds-table__sort" viewBox="0 0 16 16" aria-hidden="true">
+                              <path fill="currentColor" d="M5.25 2.5 2.5 5.25l1.06 1.06 1-1V13h1.5V5.31l1 1 1.06-1.06zm5.5 11 2.75-2.75-1.06-1.06-1 1V3h-1.5v7.69l-1-1-1.06 1.06z"></path>
+                            </svg>
+                          </span>
+                        </th>
+                        <th scope="col">Owner</th>
+                        <th scope="col">Queue</th>
+                        <th scope="col">Status</th>
+                        <th class="rds-table__cell--numeric" scope="col">Age</th>
+                        <th class="rds-table__cell--actions" scope="col">Actions</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr aria-selected="true">
+                        <td><a class="rds-table__link" href="#lists-tables">SR-1048</a></td>
+                        <td>Jordan Lee</td>
+                        <td>Facilities</td>
+                        <td><span class="rds-badge rds-badge--warning">Pending</span></td>
+                        <td class="rds-table__cell--numeric">2d</td>
+                        <td class="rds-table__cell--actions">
+                          <button class="rds-button rds-button--xs rds-button--borderless" type="button">Open</button>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td><a class="rds-table__link" href="#lists-tables">SR-1049</a></td>
+                        <td>Alex Morgan</td>
+                        <td>Security</td>
+                        <td><span class="rds-badge rds-badge--info">Open</span></td>
+                        <td class="rds-table__cell--numeric">4h</td>
+                        <td class="rds-table__cell--actions">
+                          <button class="rds-button rds-button--xs rds-button--borderless" type="button">Open</button>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td><a class="rds-table__link" href="#lists-tables">SR-1050</a></td>
+                        <td>Riley Shah</td>
+                        <td>Customer success</td>
+                        <td><span class="rds-badge rds-badge--success">Assigned</span></td>
+                        <td class="rds-table__cell--numeric">1h</td>
+                        <td class="rds-table__cell--actions">
+                          <button class="rds-button rds-button--xs rds-button--borderless" type="button">Open</button>
+                        </td>
+                      </tr>
+                      <tr aria-disabled="true">
+                        <td>SR-1051</td>
+                        <td>Morgan Chen</td>
+                        <td>Archive</td>
+                        <td><span class="rds-badge">Closed</span></td>
+                        <td class="rds-table__cell--numeric">9d</td>
+                        <td class="rds-table__cell--actions">
+                          <button class="rds-button rds-button--xs rds-button--borderless" type="button" disabled>Open</button>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </section>
+
+              <div class="component-grid">
+                <section class="rds-collection" aria-labelledby="data-grid-demo-title">
+                  <div class="rds-collection__toolbar">
+                    <div>
+                      <h3 class="rds-collection__title" id="data-grid-demo-title">Quarter summary</h3>
+                      <p class="rds-collection__meta">Data Grid keeps the tighter 36px cell rhythm from the Toolkit.</p>
+                    </div>
+                  </div>
+                  <div class="rds-data-grid-wrap">
+                    <table class="rds-data-grid" aria-label="Quarter summary data">
+                      <thead>
+                        <tr>
+                          <th scope="col"></th>
+                          <th class="rds-data-grid__cell--numeric" scope="col">Units</th>
+                          <th class="rds-data-grid__cell--numeric" scope="col">Sales</th>
+                          <th class="rds-data-grid__cell--numeric" scope="col">Tax</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <th scope="row">Item 1</th>
+                          <td class="rds-data-grid__cell--numeric">82</td>
+                          <td class="rds-data-grid__cell--numeric rds-data-grid__cell--selected">82</td>
+                          <td class="rds-data-grid__cell--numeric">82</td>
+                        </tr>
+                        <tr>
+                          <th scope="row">Item 2</th>
+                          <td class="rds-data-grid__cell--numeric">110</td>
+                          <td class="rds-data-grid__cell--numeric">110</td>
+                          <td class="rds-data-grid__cell--numeric">110</td>
+                        </tr>
+                        <tr aria-disabled="true">
+                          <th scope="row">Item 3</th>
+                          <td class="rds-data-grid__cell--numeric">193</td>
+                          <td class="rds-data-grid__cell--numeric">193</td>
+                          <td class="rds-data-grid__cell--numeric">193</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </section>
+
+                <section class="rds-collection" aria-labelledby="list-view-demo-title">
+                  <div class="rds-collection__toolbar">
+                    <div>
+                      <h3 class="rds-collection__title" id="list-view-demo-title">List view</h3>
+                      <p class="rds-collection__meta">List items support single selection, multi-selection anatomy, actions, and disabled rows.</p>
+                    </div>
+                  </div>
+                  <div class="rds-list-view" role="list">
+                    <article class="rds-list-item" role="listitem" aria-selected="true">
+                      <div class="rds-list-item__content">
+                        <span class="rds-list-item__primary">Printer unavailable</span>
+                        <span class="rds-list-item__secondary">Facilities - Updated 8 minutes ago</span>
+                      </div>
+                      <div class="rds-list-item__actions">
+                        <button class="rds-button rds-button--sm rds-button--icon-only rds-button--borderless" type="button" aria-label="Open request">
+                          <svg class="rds-button__icon" viewBox="0 0 16 16" aria-hidden="true">
+                            <path d="M4 3.25A1.25 1.25 0 0 1 5.25 2h7.5A1.25 1.25 0 0 1 14 3.25v7.5A1.25 1.25 0 0 1 12.75 12H10.5a.75.75 0 0 1 0-1.5h2V3.5h-7v2a.75.75 0 0 1-1.5 0zM2 7.25A1.25 1.25 0 0 1 3.25 6h5.5A1.25 1.25 0 0 1 10 7.25v5.5A1.25 1.25 0 0 1 8.75 14h-5.5A1.25 1.25 0 0 1 2 12.75zm1.5.25v5h5v-5z"></path>
+                          </svg>
+                        </button>
+                      </div>
+                    </article>
+                    <article class="rds-list-item rds-list-item--multiple" role="listitem">
+                      <input class="rds-choice__input" type="checkbox" aria-label="Select account access review">
+                      <div class="rds-list-item__content">
+                        <span class="rds-list-item__primary">Account access review</span>
+                        <span class="rds-list-item__secondary">Security - Updated 24 minutes ago</span>
+                      </div>
+                      <span class="rds-badge rds-badge--info">Open</span>
+                    </article>
+                    <article class="rds-list-item" role="listitem" aria-disabled="true">
+                      <div class="rds-list-item__content">
+                        <span class="rds-list-item__primary">Closed renewal question</span>
+                        <span class="rds-list-item__secondary">Unavailable in the current filter context</span>
+                      </div>
+                    </article>
+                  </div>
+                </section>
+              </div>
+
+              <div class="component-grid">
+                <section class="rds-collection" aria-labelledby="expandable-list-demo-title">
+                  <div class="rds-collection__toolbar">
+                    <div>
+                      <h3 class="rds-collection__title" id="expandable-list-demo-title">Expandable list item</h3>
+                      <p class="rds-collection__meta">Disclosure rows reveal secondary fields while preserving the list rhythm.</p>
+                    </div>
+                  </div>
+                  <div class="rds-list-view" role="list">
+                    <details class="rds-list-item rds-list-item--expanded" role="listitem" open>
+                      <summary class="rds-list-item__disclosure" aria-label="Collapse printer request"></summary>
+                      <div class="rds-list-item__content">
+                        <span class="rds-list-item__primary">Printer unavailable</span>
+                        <span class="rds-list-item__secondary">Facilities - Updated 8 minutes ago</span>
+                      </div>
+                      <span class="rds-badge rds-badge--warning">Pending</span>
+                      <div class="rds-list-item__detail">
+                        <div class="rds-list-item__detail-grid">
+                          <span>
+                            <span class="rds-list-item__label">Owner</span>
+                            <span class="rds-list-item__value">Jordan Lee</span>
+                          </span>
+                          <span>
+                            <span class="rds-list-item__label">Queue</span>
+                            <span class="rds-list-item__value">Facilities</span>
+                          </span>
+                          <span>
+                            <span class="rds-list-item__label">SLA</span>
+                            <span class="rds-list-item__value">2 hours remaining</span>
+                          </span>
+                        </div>
+                      </div>
+                    </details>
+                    <details class="rds-list-item rds-list-item--expanded" role="listitem">
+                      <summary class="rds-list-item__disclosure" aria-label="Expand access review"></summary>
+                      <div class="rds-list-item__content">
+                        <span class="rds-list-item__primary">Account access review</span>
+                        <span class="rds-list-item__secondary">Security - Updated 24 minutes ago</span>
+                      </div>
+                      <span class="rds-badge rds-badge--info">Open</span>
+                      <div class="rds-list-item__detail">
+                        <p class="rds-list-item__secondary">Pending manager confirmation before assignment.</p>
+                      </div>
+                    </details>
+                  </div>
+                </section>
+
+                <section class="rds-collection" aria-labelledby="tree-view-demo-title">
+                  <div class="rds-collection__toolbar">
+                    <div>
+                      <h3 class="rds-collection__title" id="tree-view-demo-title">Tree view</h3>
+                      <p class="rds-collection__meta">Nested operational groups use disclosure rows and compact selected states.</p>
+                    </div>
+                  </div>
+                  <ul class="rds-tree" role="tree">
+                    <li class="rds-tree-item" role="none">
+                      <details open>
+                        <summary class="rds-tree-item__row" role="treeitem">
+                          <span class="rds-tree-item__toggle" aria-hidden="true"></span>
+                          <span class="rds-tree-item__icon" aria-hidden="true">
+                            <svg class="rds-icon" viewBox="0 0 16 16">
+                              <path fill="currentColor" d="M2.5 4A1.5 1.5 0 0 1 4 2.5h3.1l1.2 1.2H12A1.5 1.5 0 0 1 13.5 5v7A1.5 1.5 0 0 1 12 13.5H4A1.5 1.5 0 0 1 2.5 12z"></path>
+                            </svg>
+                          </span>
+                          <span class="rds-tree-item__text">Service Operations</span>
+                          <span class="rds-tree-item__meta">3</span>
+                        </summary>
+                        <ul role="group">
+                          <li class="rds-tree-item" role="none">
+                            <div class="rds-tree-item__row" role="treeitem" aria-selected="true">
+                              <span class="rds-tree-item__spacer" aria-hidden="true"></span>
+                              <span class="rds-tree-item__icon" aria-hidden="true">
+                                <svg class="rds-icon" viewBox="0 0 16 16">
+                                  <path fill="currentColor" d="M4 2.5h8A1.5 1.5 0 0 1 13.5 4v8a1.5 1.5 0 0 1-1.5 1.5H4A1.5 1.5 0 0 1 2.5 12V4A1.5 1.5 0 0 1 4 2.5m0 1.5v8h8V4z"></path>
+                                </svg>
+                              </span>
+                              <span class="rds-tree-item__text">Facilities</span>
+                              <span class="rds-tree-item__meta">12</span>
+                            </div>
+                          </li>
+                          <li class="rds-tree-item" role="none">
+                            <div class="rds-tree-item__row" role="treeitem">
+                              <span class="rds-tree-item__spacer" aria-hidden="true"></span>
+                              <span class="rds-tree-item__icon" aria-hidden="true">
+                                <svg class="rds-icon" viewBox="0 0 16 16">
+                                  <path fill="currentColor" d="M4 2.5h8A1.5 1.5 0 0 1 13.5 4v8a1.5 1.5 0 0 1-1.5 1.5H4A1.5 1.5 0 0 1 2.5 12V4A1.5 1.5 0 0 1 4 2.5m0 1.5v8h8V4z"></path>
+                                </svg>
+                              </span>
+                              <span class="rds-tree-item__text">Security</span>
+                              <span class="rds-tree-item__meta">8</span>
+                            </div>
+                          </li>
+                        </ul>
+                      </details>
+                    </li>
+                  </ul>
+                </section>
+              </div>
+
+              <div class="component-grid">
+                <section class="rds-collection" aria-labelledby="activity-list-demo-title">
+                  <div class="rds-collection__toolbar">
+                    <div>
+                      <h3 class="rds-collection__title" id="activity-list-demo-title">Activity list</h3>
+                      <p class="rds-collection__meta">Avatar markers and connector lines show recent object changes.</p>
+                    </div>
+                  </div>
+                  <div class="rds-collection__body">
+                    <ol class="rds-activity-list">
+                      <li class="rds-activity-item">
+                        <span class="rds-activity-item__marker" aria-hidden="true">JL</span>
+                        <div class="rds-activity-item__body">
+                          <p class="rds-activity-item__title">Jordan Lee assigned the request</p>
+                          <p class="rds-activity-item__meta">8 minutes ago</p>
+                          <p class="rds-activity-item__text">Facilities queue ownership changed to onsite support.</p>
+                        </div>
+                      </li>
+                      <li class="rds-activity-item">
+                        <span class="rds-activity-item__marker" aria-hidden="true">AM</span>
+                        <div class="rds-activity-item__body">
+                          <p class="rds-activity-item__title">Alex Morgan added a note</p>
+                          <p class="rds-activity-item__meta">24 minutes ago</p>
+                        </div>
+                      </li>
+                      <li class="rds-activity-item">
+                        <span class="rds-activity-item__marker" aria-hidden="true">RS</span>
+                        <div class="rds-activity-item__body">
+                          <p class="rds-activity-item__title">Riley Shah changed priority</p>
+                          <p class="rds-activity-item__meta">1 hour ago</p>
+                        </div>
+                      </li>
+                    </ol>
+                  </div>
+                </section>
+
+                <section class="rds-collection" aria-labelledby="timeline-demo-title">
+                  <div class="rds-collection__toolbar">
+                    <div>
+                      <h3 class="rds-collection__title" id="timeline-demo-title">Timeline</h3>
+                      <p class="rds-collection__meta">Chronological events use numbered milestones and compact annotations.</p>
+                    </div>
+                  </div>
+                  <div class="rds-collection__body">
+                    <ol class="rds-timeline">
+                      <li class="rds-timeline-item">
+                        <span class="rds-timeline-item__marker" aria-hidden="true">1</span>
+                        <div class="rds-timeline-item__body">
+                          <span class="rds-timeline-item__time">08:30</span>
+                          <p class="rds-timeline-item__title">Request created</p>
+                          <p class="rds-timeline-item__text">Customer reported the printer outage.</p>
+                        </div>
+                      </li>
+                      <li class="rds-timeline-item">
+                        <span class="rds-timeline-item__marker" aria-hidden="true">2</span>
+                        <div class="rds-timeline-item__body">
+                          <span class="rds-timeline-item__time">08:42</span>
+                          <p class="rds-timeline-item__title">Triage complete</p>
+                          <p class="rds-timeline-item__text">Routed to facilities with high priority.</p>
+                        </div>
+                      </li>
+                      <li class="rds-timeline-item">
+                        <span class="rds-timeline-item__marker" aria-hidden="true">3</span>
+                        <div class="rds-timeline-item__body">
+                          <span class="rds-timeline-item__time">09:05</span>
+                          <p class="rds-timeline-item__title">Technician dispatched</p>
+                          <p class="rds-timeline-item__text">Onsite support accepted the work order.</p>
+                        </div>
+                      </li>
+                    </ol>
+                  </div>
+                </section>
+              </div>
+
+              <div class="theme-preview" data-theme="dark">
+                <div class="rds-body-sm rds-semibold">Dark theme</div>
+                <div class="rds-table-wrap">
+                  <table class="rds-table">
+                    <thead>
+                      <tr>
+                        <th scope="col">Request</th>
+                        <th scope="col">Status</th>
+                        <th class="rds-table__cell--numeric" scope="col">Age</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr aria-selected="true">
+                        <td><a class="rds-table__link" href="#lists-tables">SR-1080</a></td>
+                        <td><span class="rds-badge rds-badge--success">Assigned</span></td>
+                        <td class="rds-table__cell--numeric">3h</td>
+                      </tr>
+                      <tr>
+                        <td><a class="rds-table__link" href="#lists-tables">SR-1081</a></td>
+                        <td><span class="rds-badge rds-badge--warning">Pending</span></td>
+                        <td class="rds-table__cell--numeric">1d</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="section" id="overlays-feedback">
+            <div class="section__header">
+              <div>
+                <h2 class="rds-heading-sm">Overlays and Feedback</h2>
+              </div>
+              <p class="rds-body-sm">Dialogs, scrims, toast notifications, banners, and tooltips cover transient feedback and layered flows.</p>
+            </div>
+
+            <div class="layout-demo">
+              <section class="rds-collection" aria-labelledby="dialog-demo-title">
+                <div class="rds-collection__toolbar">
+                  <div>
+                    <h3 class="rds-collection__title" id="dialog-demo-title">Dialog</h3>
+                    <p class="rds-collection__meta">Dialog surfaces use a scrim layer, raised surface, fixed header, scrollable body, and action footer.</p>
+                  </div>
+                </div>
+                <div class="rds-scrim">
+                  <section class="rds-dialog" role="dialog" aria-modal="true" aria-labelledby="publish-dialog-title">
+                    <header class="rds-dialog__header">
+                      <h3 class="rds-dialog__title" id="publish-dialog-title">Publish configuration</h3>
+                      <button class="rds-button rds-button--sm rds-button--icon-only rds-button--borderless" type="button" aria-label="Close dialog">x</button>
+                    </header>
+                    <div class="rds-dialog__body">
+                      <p>Publish the selected configuration to the customer service workspace. Users will see the updated rule set after refresh.</p>
+                      <div class="rds-message-banner rds-message-banner--warning">
+                        <span class="rds-message-banner__icon" aria-hidden="true">!</span>
+                        <div>
+                          <p class="rds-message-banner__title">Two unpublished rule changes</p>
+                          <p class="rds-message-banner__body">Review dependent field logic before this update is made available.</p>
+                        </div>
+                      </div>
+                    </div>
+                    <footer class="rds-dialog__footer">
+                      <div class="rds-dialog__actions">
+                        <button class="rds-button rds-button--borderless" type="button">Cancel</button>
+                        <button class="rds-button rds-button--cta" type="button">Publish</button>
+                      </div>
+                    </footer>
+                  </section>
+                </div>
+              </section>
+
+              <div class="component-grid">
+                <section class="rds-collection" aria-labelledby="toast-demo-title">
+                  <div class="rds-collection__toolbar">
+                    <div>
+                      <h3 class="rds-collection__title" id="toast-demo-title">Toast Shell</h3>
+                      <p class="rds-collection__meta">Stacked toast messages sit inside a reusable shell and use border accents for status.</p>
+                    </div>
+                  </div>
+                  <div class="rds-collection__body">
+                    <div class="rds-toast-shell" role="status" aria-live="polite">
+                      <div class="rds-toast rds-toast--success">
+                        <span class="rds-toast__icon" aria-hidden="true">i</span>
+                        <div>
+                          <p class="rds-toast__title">Configuration published</p>
+                          <p class="rds-toast__body">The workspace is now using the latest rules.</p>
+                        </div>
+                        <button class="rds-toast__close" type="button" aria-label="Dismiss notification">x</button>
+                      </div>
+                      <div class="rds-toast rds-toast--warning">
+                        <span class="rds-toast__icon" aria-hidden="true">!</span>
+                        <div>
+                          <p class="rds-toast__title">Rule evaluation delayed</p>
+                          <p class="rds-toast__body">Some values are still loading from the preview context.</p>
+                        </div>
+                        <button class="rds-toast__close" type="button" aria-label="Dismiss notification">x</button>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+
+                <section class="rds-collection" aria-labelledby="feedback-demo-title">
+                  <div class="rds-collection__toolbar">
+                    <div>
+                      <h3 class="rds-collection__title" id="feedback-demo-title">Inline Feedback</h3>
+                      <p class="rds-collection__meta">Existing banner and tooltip classes are included in this feedback pass.</p>
+                    </div>
+                  </div>
+                  <div class="rds-collection__body">
+                    <div class="rds-message-banner rds-message-banner--success">
+                      <span class="rds-message-banner__icon" aria-hidden="true">i</span>
+                      <div>
+                        <p class="rds-message-banner__title">Preview data loaded</p>
+                        <p class="rds-message-banner__body">All dependent service values are available for this session.</p>
+                      </div>
+                    </div>
+                    <span class="rds-tooltip">
+                      <button class="rds-button rds-button--outline" type="button">Hover for details</button>
+                      <span class="rds-tooltip__content" role="tooltip">Published changes may take a few minutes to appear.</span>
+                    </span>
+                  </div>
+                </section>
+              </div>
+
+              <div class="theme-preview" data-theme="dark">
+                <div class="rds-body-sm rds-semibold">Dark theme</div>
+                <div class="rds-scrim">
+                  <section class="rds-dialog rds-dialog--sm" role="dialog" aria-modal="true" aria-labelledby="dark-dialog-title">
+                    <header class="rds-dialog__header">
+                      <h3 class="rds-dialog__title" id="dark-dialog-title">Discard draft</h3>
+                    </header>
+                    <div class="rds-dialog__body">
+                      <p>This draft has local changes that have not been published.</p>
+                    </div>
+                    <footer class="rds-dialog__footer">
+                      <div class="rds-dialog__actions">
+                        <button class="rds-button rds-button--borderless" type="button">Keep editing</button>
+                        <button class="rds-button rds-button--destructive" type="button">Discard</button>
+                      </div>
+                    </footer>
+                  </section>
+                </div>
+                <div class="rds-toast-shell" role="status" aria-live="polite">
+                  <div class="rds-toast rds-toast--danger">
+                    <span class="rds-toast__icon" aria-hidden="true">!</span>
+                    <div>
+                      <p class="rds-toast__title">Publish failed</p>
+                      <p class="rds-toast__body">The service connection returned a validation error.</p>
+                    </div>
+                    <button class="rds-toast__close" type="button" aria-label="Dismiss notification">x</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="section" id="advanced-components">
+            <div class="section__header">
+              <div>
+                <h2 class="rds-heading-sm">Advanced Components</h2>
+              </div>
+              <p class="rds-body-sm">Advanced Toolkit patterns cover workspace search, object summaries, calendars, gauges, and metric cards.</p>
+            </div>
+
+            <div class="layout-demo">
+              <section class="rds-welcome-banner" aria-labelledby="welcome-banner-demo-title">
+                <div class="rds-welcome-banner__content">
+                  <p class="rds-welcome-banner__eyebrow">Service workspace</p>
+                  <h3 class="rds-welcome-banner__title" id="welcome-banner-demo-title">Welcome back, Jordan</h3>
+                  <p class="rds-welcome-banner__body">Review urgent service requests, monitor queues, and continue the work that needs attention today.</p>
+                  <div class="rds-welcome-banner__actions">
+                    <button class="rds-button rds-button--cta" type="button">Open queue</button>
+                    <button class="rds-button rds-button--outline" type="button">View dashboard</button>
+                  </div>
+                </div>
+                <aside class="rds-welcome-banner__aside" aria-label="Workspace summary">
+                  <div class="rds-welcome-banner__stat">
+                    <span class="rds-welcome-banner__stat-value">18</span>
+                    <span class="rds-welcome-banner__stat-label">Open requests</span>
+                  </div>
+                  <div class="rds-welcome-banner__stat">
+                    <span class="rds-welcome-banner__stat-value">94%</span>
+                    <span class="rds-welcome-banner__stat-label">SLA health</span>
+                  </div>
+                </aside>
+              </section>
+
+              <div class="component-grid">
+                <section class="rds-collection" aria-labelledby="smart-search-demo-title">
+                  <div class="rds-collection__toolbar">
+                    <div>
+                      <h3 class="rds-collection__title" id="smart-search-demo-title">Smart Search</h3>
+                      <p class="rds-collection__meta">A search field with applied filter chips and keyboard-friendly result rows.</p>
+                    </div>
+                  </div>
+                  <div class="rds-collection__body">
+                    <section class="rds-smart-search" role="search" aria-label="Service request search">
+                      <div class="rds-smart-search__bar">
+                        <span class="rds-smart-search__icon" aria-hidden="true">
+                          <svg class="rds-icon" viewBox="0 0 16 16">
+                            <path fill="currentColor" d="M7 2a5 5 0 1 0 3.16 8.88l2.48 2.48a.72.72 0 0 0 1.02-1.02l-2.48-2.48A5 5 0 0 0 7 2m0 1.5a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7"></path>
+                          </svg>
+                        </span>
+                        <input class="rds-smart-search__input" type="search" value="printer" aria-label="Search requests">
+                        <button class="rds-button rds-button--sm rds-button--borderless" type="button">Clear</button>
+                      </div>
+                      <div class="rds-smart-search__filters" aria-label="Applied filters">
+                        <span class="rds-smart-search__filter">Status <span class="rds-smart-search__filter-value">Open</span></span>
+                        <span class="rds-smart-search__filter">Queue <span class="rds-smart-search__filter-value">Facilities</span></span>
+                        <span class="rds-smart-search__filter">Priority <span class="rds-smart-search__filter-value">High</span></span>
+                      </div>
+                      <div class="rds-smart-search__results" role="listbox" aria-label="Search suggestions">
+                        <a class="rds-smart-search__result" href="#advanced-components" role="option" aria-selected="true">
+                          <span>
+                            <span class="rds-smart-search__result-title">Printer unavailable in Austin office</span>
+                            <span class="rds-smart-search__result-meta">SR-1080 - Facilities - Updated 8 minutes ago</span>
+                          </span>
+                          <span class="rds-badge rds-badge--warning">Pending</span>
+                        </a>
+                        <a class="rds-smart-search__result" href="#advanced-components" role="option">
+                          <span>
+                            <span class="rds-smart-search__result-title">Printer toner replacement request</span>
+                            <span class="rds-smart-search__result-meta">SR-1076 - Procurement - Updated yesterday</span>
+                          </span>
+                          <span class="rds-badge rds-badge--info">Open</span>
+                        </a>
+                      </div>
+                    </section>
+                  </div>
+                </section>
+
+                <section class="rds-collection" aria-labelledby="item-overview-demo-title">
+                  <div class="rds-collection__toolbar">
+                    <div>
+                      <h3 class="rds-collection__title" id="item-overview-demo-title">Item Overview</h3>
+                      <p class="rds-collection__meta">A compact object summary with identity, actions, status, ownership, and SLA fields.</p>
+                    </div>
+                  </div>
+                  <div class="rds-collection__body">
+                    <article class="rds-item-overview">
+                      <header class="rds-item-overview__header">
+                        <span class="rds-item-overview__icon" aria-hidden="true">
+                          <svg class="rds-icon" viewBox="0 0 16 16">
+                            <path fill="currentColor" d="M3.5 2.5A1.5 1.5 0 0 0 2 4v8a1.5 1.5 0 0 0 1.5 1.5h9A1.5 1.5 0 0 0 14 12V4a1.5 1.5 0 0 0-1.5-1.5zm0 1.5h9v8h-9zM5 5.5h6v1H5zm0 2h4v1H5zm0 2h5v1H5z"></path>
+                          </svg>
+                        </span>
+                        <div>
+                          <h3 class="rds-item-overview__title">SR-1080 Printer unavailable</h3>
+                          <p class="rds-item-overview__subtitle">Facilities request opened by Alex Morgan</p>
+                        </div>
+                        <div class="rds-item-overview__actions">
+                          <button class="rds-button rds-button--outline" type="button">Assign</button>
+                          <button class="rds-button rds-button--cta" type="button">Update</button>
+                        </div>
+                      </header>
+                      <dl class="rds-item-overview__summary">
+                        <div class="rds-item-overview__metric">
+                          <dt class="rds-item-overview__label">Status</dt>
+                          <dd class="rds-item-overview__value">Pending</dd>
+                        </div>
+                        <div class="rds-item-overview__metric">
+                          <dt class="rds-item-overview__label">Owner</dt>
+                          <dd class="rds-item-overview__value">Jordan Lee</dd>
+                        </div>
+                        <div class="rds-item-overview__metric">
+                          <dt class="rds-item-overview__label">SLA</dt>
+                          <dd class="rds-item-overview__value">2h remaining</dd>
+                        </div>
+                      </dl>
+                    </article>
+                  </div>
+                </section>
+              </div>
+
+              <div class="component-grid component-grid--stacked">
+                <section class="rds-collection" aria-labelledby="data-viz-demo-title">
+                  <div class="rds-collection__toolbar">
+                    <div>
+                      <h3 class="rds-collection__title" id="data-viz-demo-title">Data Visualization</h3>
+                      <p class="rds-collection__meta">Operational chart card with legend, bars, summary metrics, and dark theme support.</p>
+                    </div>
+                  </div>
+                  <div class="rds-collection__body">
+                    <section class="rds-data-viz rds-data-viz--textured" aria-labelledby="data-viz-chart-title">
+                      <header class="rds-data-viz__header">
+                        <div>
+                          <h3 class="rds-data-viz__title" id="data-viz-chart-title">Requests by day</h3>
+                          <p class="rds-data-viz__meta">Last seven days across service queues</p>
+                        </div>
+                        <div class="rds-data-viz__legend" aria-label="Chart legend">
+                          <span class="rds-data-viz__legend-item">
+                            <span class="rds-data-viz__legend-swatch" aria-hidden="true"></span>
+                            Open
+                          </span>
+                          <span class="rds-data-viz__legend-item">
+                            <span class="rds-data-viz__legend-swatch rds-data-viz__legend-swatch--secondary" aria-hidden="true"></span>
+                            Escalated
+                          </span>
+                        </div>
+                      </header>
+                      <div class="rds-data-viz__plot" role="img" aria-label="Bar chart showing request volume from Monday to Sunday">
+                        <span class="rds-data-viz__bar" style="--rds-data-viz-value: 44%">Mon</span>
+                        <span class="rds-data-viz__bar" style="--rds-data-viz-value: 62%">Tue</span>
+                        <span class="rds-data-viz__bar rds-data-viz__bar--secondary" style="--rds-data-viz-value: 38%">Wed</span>
+                        <span class="rds-data-viz__bar" style="--rds-data-viz-value: 74%">Thu</span>
+                        <span class="rds-data-viz__bar" style="--rds-data-viz-value: 58%">Fri</span>
+                        <span class="rds-data-viz__bar rds-data-viz__bar--secondary" style="--rds-data-viz-value: 82%">Sat</span>
+                        <span class="rds-data-viz__bar" style="--rds-data-viz-value: 48%">Sun</span>
+                      </div>
+                      <dl class="rds-data-viz__summary">
+                        <div class="rds-data-viz__metric">
+                          <dt class="rds-data-viz__metric-label">Open requests</dt>
+                          <dd class="rds-data-viz__metric-value">428</dd>
+                        </div>
+                        <div class="rds-data-viz__metric">
+                          <dt class="rds-data-viz__metric-label">Escalations</dt>
+                          <dd class="rds-data-viz__metric-value">37</dd>
+                        </div>
+                        <div class="rds-data-viz__metric">
+                          <dt class="rds-data-viz__metric-label">Median response</dt>
+                          <dd class="rds-data-viz__metric-value">18m</dd>
+                        </div>
+                      </dl>
+                    </section>
+                  </div>
+                </section>
+
+                <section class="rds-collection" aria-labelledby="collection-detail-demo-title">
+                  <div class="rds-collection__toolbar">
+                    <div>
+                      <h3 class="rds-collection__title" id="collection-detail-demo-title">Collection Detail</h3>
+                      <p class="rds-collection__meta">Split collection with selectable records and a detail panel for object review.</p>
+                    </div>
+                  </div>
+                  <div class="rds-collection__body">
+                    <section class="rds-collection-detail" aria-label="Request collection detail">
+                      <div class="rds-collection-detail__list" role="listbox" aria-label="Requests">
+                        <div class="rds-collection-detail__list-header">
+                          <h3 class="rds-collection-detail__title">Requests</h3>
+                          <p class="rds-collection-detail__meta">4 active items</p>
+                        </div>
+                        <button class="rds-collection-detail__item" type="button" role="option" aria-selected="true">
+                          <span class="rds-collection-detail__item-title">SR-1080 Printer unavailable</span>
+                          <span class="rds-collection-detail__item-meta">Facilities - Pending</span>
+                        </button>
+                        <button class="rds-collection-detail__item" type="button" role="option" aria-selected="false">
+                          <span class="rds-collection-detail__item-title">SR-1091 Network latency</span>
+                          <span class="rds-collection-detail__item-meta">Infrastructure - Critical</span>
+                        </button>
+                        <button class="rds-collection-detail__item" type="button" role="option" aria-selected="false">
+                          <span class="rds-collection-detail__item-title">SR-1104 Badge access</span>
+                          <span class="rds-collection-detail__item-meta">Security - Open</span>
+                        </button>
+                      </div>
+                      <article class="rds-collection-detail__panel" aria-labelledby="collection-detail-title">
+                        <header class="rds-collection-detail__header">
+                          <div>
+                            <h3 class="rds-collection-detail__title" id="collection-detail-title">Printer unavailable</h3>
+                            <p class="rds-collection-detail__meta">Opened by Alex Morgan - Updated 24 minutes ago</p>
+                          </div>
+                          <div class="rds-collection-detail__actions">
+                            <button class="rds-button rds-button--outline" type="button">Reassign</button>
+                            <button class="rds-button rds-button--cta" type="button">Resolve</button>
+                          </div>
+                        </header>
+                        <dl class="rds-collection-detail__summary">
+                          <div class="rds-collection-detail__field">
+                            <dt class="rds-collection-detail__label">Status</dt>
+                            <dd class="rds-collection-detail__value">Pending customer</dd>
+                          </div>
+                          <div class="rds-collection-detail__field">
+                            <dt class="rds-collection-detail__label">Owner</dt>
+                            <dd class="rds-collection-detail__value">Jordan Lee</dd>
+                          </div>
+                          <div class="rds-collection-detail__field">
+                            <dt class="rds-collection-detail__label">Priority</dt>
+                            <dd class="rds-collection-detail__value">Medium</dd>
+                          </div>
+                          <div class="rds-collection-detail__field">
+                            <dt class="rds-collection-detail__label">SLA</dt>
+                            <dd class="rds-collection-detail__value">2h remaining</dd>
+                          </div>
+                        </dl>
+                        <div class="rds-message-banner">
+                          <strong>Next step:</strong> Confirm replacement toner delivery before closing this request.
+                        </div>
+                      </article>
+                    </section>
+                  </div>
+                </section>
+
+                <section class="rds-collection" aria-labelledby="info-organizer-demo-title">
+                  <div class="rds-collection__toolbar">
+                    <div>
+                      <h3 class="rds-collection__title" id="info-organizer-demo-title">Information Organizer</h3>
+                      <p class="rds-collection__meta">Navigation plus structured sections for dense profile and operational information.</p>
+                    </div>
+                  </div>
+                  <div class="rds-collection__body">
+                    <section class="rds-info-organizer" aria-label="Customer information organizer">
+                      <nav class="rds-info-organizer__nav" aria-label="Profile sections">
+                        <a class="rds-info-organizer__nav-link" href="#advanced-components" aria-current="page">
+                          Summary
+                          <span class="rds-info-organizer__nav-meta">6</span>
+                        </a>
+                        <a class="rds-info-organizer__nav-link" href="#advanced-components">
+                          Contacts
+                          <span class="rds-info-organizer__nav-meta">3</span>
+                        </a>
+                        <a class="rds-info-organizer__nav-link" href="#advanced-components">
+                          Activity
+                          <span class="rds-info-organizer__nav-meta">12</span>
+                        </a>
+                      </nav>
+                      <div class="rds-info-organizer__content">
+                        <section class="rds-info-organizer__section" aria-labelledby="info-summary-title">
+                          <div>
+                            <h3 class="rds-info-organizer__title" id="info-summary-title">Account summary</h3>
+                            <p class="rds-info-organizer__meta">Redwood Industries - Enterprise support</p>
+                          </div>
+                          <p class="rds-info-organizer__body">High-touch customer with active facilities and infrastructure requests across two regions.</p>
+                          <div class="rds-info-organizer__grid">
+                            <div class="rds-info-organizer__tile">
+                              <span class="rds-info-organizer__tile-label">Health</span>
+                              <span class="rds-info-organizer__tile-value">Good</span>
+                            </div>
+                            <div class="rds-info-organizer__tile">
+                              <span class="rds-info-organizer__tile-label">Open SRs</span>
+                              <span class="rds-info-organizer__tile-value">14</span>
+                            </div>
+                            <div class="rds-info-organizer__tile">
+                              <span class="rds-info-organizer__tile-label">Renewal</span>
+                              <span class="rds-info-organizer__tile-value">Aug 2026</span>
+                            </div>
+                          </div>
+                        </section>
+                        <section class="rds-info-organizer__section" aria-labelledby="info-activity-title">
+                          <div>
+                            <h3 class="rds-info-organizer__title" id="info-activity-title">Recent activity</h3>
+                            <p class="rds-info-organizer__meta">Latest cross-team updates</p>
+                          </div>
+                          <ul class="rds-activity-list">
+                            <li class="rds-activity-item">
+                              <span class="rds-activity-item__marker">1</span>
+                              <div class="rds-activity-item__body">
+                                <h4 class="rds-activity-item__title">Facilities queue assigned replacement task</h4>
+                                <p class="rds-activity-item__meta">18 minutes ago</p>
+                              </div>
+                            </li>
+                            <li class="rds-activity-item">
+                              <span class="rds-activity-item__marker">2</span>
+                              <div class="rds-activity-item__body">
+                                <h4 class="rds-activity-item__title">Customer contact confirmed onsite availability</h4>
+                                <p class="rds-activity-item__meta">1 hour ago</p>
+                              </div>
+                            </li>
+                          </ul>
+                        </section>
+                      </div>
+                    </section>
+                  </div>
+                </section>
+              </div>
+
+              <div class="component-grid">
+                <section class="rds-collection" aria-labelledby="calendar-demo-title">
+                  <div class="rds-collection__toolbar">
+                    <div>
+                      <h3 class="rds-collection__title" id="calendar-demo-title">Calendar</h3>
+                      <p class="rds-collection__meta">Month view with toolbar controls, selected day state, muted overflow dates, and compact event chips.</p>
+                    </div>
+                  </div>
+                  <div class="rds-collection__body">
+                    <section class="rds-calendar" aria-label="Team schedule">
+                      <header class="rds-calendar__header">
+                        <div>
+                          <p class="rds-calendar__eyebrow">Calendar</p>
+                          <h3 class="rds-calendar__title">May 2026</h3>
+                        </div>
+                        <div class="rds-calendar__actions">
+                          <button class="rds-button rds-button--sm rds-button--borderless" type="button">Today</button>
+                          <div class="rds-toggle-button-group" role="group" aria-label="Calendar view">
+                            <button class="rds-button rds-button--sm rds-toggle-button" type="button" aria-pressed="true">Month</button>
+                            <button class="rds-button rds-button--sm rds-toggle-button" type="button" aria-pressed="false">Week</button>
+                          </div>
+                        </div>
+                      </header>
+                      <div class="rds-calendar__grid" role="grid" aria-label="May 2026">
+                        <span class="rds-calendar__weekday">Sun</span>
+                        <span class="rds-calendar__weekday">Mon</span>
+                        <span class="rds-calendar__weekday">Tue</span>
+                        <span class="rds-calendar__weekday">Wed</span>
+                        <span class="rds-calendar__weekday">Thu</span>
+                        <span class="rds-calendar__weekday">Fri</span>
+                        <span class="rds-calendar__weekday">Sat</span>
+                        <div class="rds-calendar__day rds-calendar__day--muted">26</div>
+                        <div class="rds-calendar__day rds-calendar__day--muted">27</div>
+                        <div class="rds-calendar__day rds-calendar__day--muted">28</div>
+                        <div class="rds-calendar__day rds-calendar__day--muted">29</div>
+                        <div class="rds-calendar__day">1</div>
+                        <div class="rds-calendar__day">2</div>
+                        <div class="rds-calendar__day">3</div>
+                        <div class="rds-calendar__day">
+                          <span class="rds-calendar__date">4</span>
+                          <span class="rds-calendar__event">Queue review</span>
+                        </div>
+                        <div class="rds-calendar__day">5</div>
+                        <div class="rds-calendar__day rds-calendar__day--selected">
+                          <span class="rds-calendar__date">6</span>
+                          <span class="rds-calendar__event">SLA sync</span>
+                          <span class="rds-calendar__event rds-calendar__event--warning">Escalation</span>
+                        </div>
+                        <div class="rds-calendar__day">7</div>
+                        <div class="rds-calendar__day">8</div>
+                        <div class="rds-calendar__day">9</div>
+                        <div class="rds-calendar__day">10</div>
+                      </div>
+                    </section>
+                  </div>
+                </section>
+
+                <section class="rds-collection" aria-labelledby="metrics-demo-title">
+                  <div class="rds-collection__toolbar">
+                    <div>
+                      <h3 class="rds-collection__title" id="metrics-demo-title">Gauge and Scoreboard</h3>
+                      <p class="rds-collection__meta">Rating, meter, circular progress, and KPI card treatments derived from the Gauge and Scoreboard pages.</p>
+                    </div>
+                  </div>
+                  <div class="rds-collection__body">
+                    <section class="rds-gauge" aria-labelledby="gauge-demo-title">
+                      <div class="rds-gauge__header">
+                        <div>
+                          <p class="rds-gauge__label">Customer rating</p>
+                          <h3 class="rds-gauge__value" id="gauge-demo-title">4.5</h3>
+                        </div>
+                        <span class="rds-badge rds-badge--success">Strong</span>
+                      </div>
+                      <div class="rds-rating-gauge" aria-label="4.5 out of 5 stars">
+                        <span class="rds-rating-gauge__star rds-rating-gauge__star--filled">★</span>
+                        <span class="rds-rating-gauge__star rds-rating-gauge__star--filled">★</span>
+                        <span class="rds-rating-gauge__star rds-rating-gauge__star--filled">★</span>
+                        <span class="rds-rating-gauge__star rds-rating-gauge__star--filled">★</span>
+                        <span class="rds-rating-gauge__star rds-rating-gauge__star--half">★</span>
+                      </div>
+                      <div class="rds-meter-bar" aria-label="SLA health 76 percent">
+                        <span class="rds-meter-bar__fill" style="width: 76%"></span>
+                      </div>
+                    </section>
+                    <div class="component-grid">
+                      <div class="rds-meter-circle" style="--rds-meter-circle-value: 76%" aria-label="76 percent complete">
+                        <span class="rds-meter-circle__value">76%</span>
+                      </div>
+                      <article class="rds-scoreboard-card" aria-labelledby="scoreboard-demo-title">
+                        <header class="rds-scoreboard-card__header">
+                          <div>
+                            <p class="rds-scoreboard-card__label">Open requests</p>
+                            <h3 class="rds-scoreboard-card__value" id="scoreboard-demo-title">128</h3>
+                          </div>
+                          <span class="rds-scoreboard-card__trend rds-scoreboard-card__trend--success">+12%</span>
+                        </header>
+                        <div class="rds-scoreboard-card__chart" aria-hidden="true">
+                          <span style="height: 42%"></span>
+                          <span style="height: 58%"></span>
+                          <span style="height: 48%"></span>
+                          <span style="height: 72%"></span>
+                          <span style="height: 64%"></span>
+                          <span style="height: 86%"></span>
+                        </div>
+                        <p class="rds-scoreboard-card__meta">Compared with the previous seven days</p>
+                      </article>
+                    </div>
+                  </div>
+                </section>
+              </div>
+
+              <div class="component-grid">
+                <article class="rds-hierarchy-card rds-hierarchy-card--focus" aria-labelledby="hierarchy-demo-title">
+                  <span class="rds-hierarchy-card__media" aria-hidden="true">RW</span>
+                  <div class="rds-hierarchy-card__content">
+                    <h3 class="rds-hierarchy-card__title" id="hierarchy-demo-title">
+                      <a class="rds-hierarchy-card__link" href="#advanced-components">Jordan Lee</a>
+                    </h3>
+                    <p class="rds-hierarchy-card__meta">Support operations director</p>
+                    <div class="rds-hierarchy-card__contact">
+                      <span>(000) 000-0000</span>
+                      <span>0000 0th Av #0000, City, State, 00000, Country</span>
+                      <a class="rds-hierarchy-card__link" href="mailto:email@domain.com">email@domain.com</a>
+                    </div>
+                  </div>
+                  <button class="rds-button rds-button--sm rds-button--borderless rds-button--icon-only" type="button" aria-label="More actions">...</button>
+                  <nav class="rds-hierarchy-card__tabs" aria-label="Hierarchy sections">
+                    <span class="rds-hierarchy-card__tab" aria-selected="true">Directs <span class="rds-badge">00</span></span>
+                    <span class="rds-hierarchy-card__tab">Total Reports <span class="rds-badge">00</span></span>
+                    <span class="rds-hierarchy-card__tab">Departments <span class="rds-badge">00</span></span>
+                    <span class="rds-hierarchy-card__tab">Locations <span class="rds-badge">00</span></span>
+                  </nav>
+                </article>
+
+                <section class="rds-conveyor rds-conveyor--compact" aria-labelledby="conveyor-demo-title">
+                  <header class="rds-conveyor__header">
+                    <div>
+                      <h3 class="rds-conveyor__title" id="conveyor-demo-title">Conveyor</h3>
+                      <p class="rds-conveyor__meta">Horizontally scrollable work cards with selected state and progress.</p>
+                    </div>
+                  </header>
+                  <div class="rds-conveyor__viewport">
+                    <button class="rds-conveyor-control" type="button" aria-label="Previous">&#8249;</button>
+                    <div class="rds-conveyor__track" aria-label="Service workflow">
+                      <article class="rds-conveyor__item" tabindex="0" aria-selected="true">
+                        <div>
+                          <h4 class="rds-conveyor__item-title">Triage</h4>
+                          <p class="rds-conveyor__item-meta">14 requests assigned</p>
+                        </div>
+                        <div class="rds-conveyor__progress" aria-hidden="true">
+                          <span class="rds-conveyor__progress-fill" style="--rds-conveyor-progress: 82%"></span>
+                        </div>
+                      </article>
+                      <article class="rds-conveyor__item" tabindex="0">
+                        <div>
+                          <h4 class="rds-conveyor__item-title">Diagnosis</h4>
+                          <p class="rds-conveyor__item-meta">9 requests active</p>
+                        </div>
+                        <div class="rds-conveyor__progress" aria-hidden="true">
+                          <span class="rds-conveyor__progress-fill" style="--rds-conveyor-progress: 56%"></span>
+                        </div>
+                      </article>
+                      <article class="rds-conveyor__item" aria-disabled="true">
+                        <div>
+                          <h4 class="rds-conveyor__item-title">Resolution</h4>
+                          <p class="rds-conveyor__item-meta">No requests in this stage</p>
+                        </div>
+                        <div class="rds-conveyor__progress" aria-hidden="true">
+                          <span class="rds-conveyor__progress-fill" style="--rds-conveyor-progress: 0%"></span>
+                        </div>
+                      </article>
+                    </div>
+                    <button class="rds-conveyor-control" type="button" aria-label="Next">&#8250;</button>
+                  </div>
+                  <div class="rds-conveyor__viewport">
+                    <button class="rds-conveyor-control" type="button" aria-label="Previous filters">&#8249;</button>
+                    <div class="rds-conveyor__chip-row" aria-label="Scrollable filters">
+                      <span class="rds-chip rds-chip--smart">Value</span>
+                      <span class="rds-chip rds-chip--smart">Value</span>
+                      <span class="rds-chip rds-chip--smart">Value</span>
+                      <span class="rds-chip rds-chip--smart">Value</span>
+                      <span class="rds-chip rds-chip--smart">Value</span>
+                    </div>
+                    <button class="rds-conveyor-control" type="button" aria-label="Next filters">&#8250;</button>
+                  </div>
+                </section>
+              </div>
+
+              <div class="component-grid">
+                <section class="rds-film-strip rds-film-strip--compact" aria-labelledby="film-strip-demo-title">
+                  <header class="rds-film-strip__header">
+                    <div>
+                      <h3 class="rds-film-strip__title" id="film-strip-demo-title">Film Strip</h3>
+                      <p class="rds-film-strip__meta">Preview rail for related records, images, or workflow snapshots.</p>
+                    </div>
+                    <div class="rds-film-strip__actions">
+                      <button class="rds-button rds-button--sm rds-button--borderless" type="button">View all</button>
+                    </div>
+                  </header>
+                  <div class="rds-film-strip__viewport">
+                    <button class="rds-film-strip-control" type="button" aria-label="Previous">&#8249;</button>
+                    <div class="rds-film-strip__track" aria-label="Request snapshots">
+                      <article class="rds-film-strip__frame" tabindex="0" aria-current="true">
+                        <div class="rds-film-strip__preview rds-film-strip__preview--texture" aria-hidden="true">01</div>
+                        <div class="rds-film-strip__caption">
+                          <span class="rds-film-strip__label">Network map</span>
+                          <span class="rds-film-strip__meta">Updated today</span>
+                        </div>
+                      </article>
+                      <article class="rds-film-strip__frame" tabindex="0">
+                        <div class="rds-film-strip__preview rds-film-strip__preview--pattern" aria-hidden="true">02</div>
+                        <div class="rds-film-strip__caption">
+                          <span class="rds-film-strip__label">Router logs</span>
+                          <span class="rds-film-strip__meta">2 attachments</span>
+                        </div>
+                      </article>
+                      <article class="rds-film-strip__frame" aria-disabled="true">
+                        <div class="rds-film-strip__preview" aria-hidden="true">03</div>
+                        <div class="rds-film-strip__caption">
+                          <span class="rds-film-strip__label">Pending file</span>
+                          <span class="rds-film-strip__meta">Unavailable</span>
+                        </div>
+                      </article>
+                    </div>
+                    <button class="rds-film-strip-control" type="button" aria-label="Next">&#8250;</button>
+                  </div>
+                </section>
+
+                <section class="rds-indexer rds-indexer--compact" aria-labelledby="indexer-demo-title">
+                  <header class="rds-indexer__header">
+                    <div>
+                      <h3 class="rds-indexer__title" id="indexer-demo-title">Indexer</h3>
+                      <p class="rds-indexer__meta">Dense indexed list for contacts, accounts, or searchable record sets.</p>
+                    </div>
+                  </header>
+                  <ul class="rds-indexer__list" aria-label="Indexed contacts">
+                    <li class="rds-indexer__item" tabindex="0" aria-selected="true">
+                      <span class="rds-indexer__avatar" aria-hidden="true">A</span>
+                      <span>
+                        <span class="rds-indexer__name">Avery Morgan</span>
+                        <span class="rds-indexer__detail">Facilities queue lead</span>
+                      </span>
+                      <span class="rds-badge">Active</span>
+                    </li>
+                    <li class="rds-indexer__item" tabindex="0">
+                      <span class="rds-indexer__avatar" aria-hidden="true">J</span>
+                      <span>
+                        <span class="rds-indexer__name">Jordan Lee</span>
+                        <span class="rds-indexer__detail">Support operations</span>
+                      </span>
+                      <span class="rds-badge rds-badge--info">Owner</span>
+                    </li>
+                    <li class="rds-indexer__item" aria-disabled="true">
+                      <span class="rds-indexer__avatar" aria-hidden="true">R</span>
+                      <span>
+                        <span class="rds-indexer__name">Riley Shah</span>
+                        <span class="rds-indexer__detail">Unavailable</span>
+                      </span>
+                      <span class="rds-badge">Away</span>
+                    </li>
+                  </ul>
+                  <nav class="rds-indexer__rail" aria-label="Contact index">
+                    <a class="rds-indexer__letter" href="#advanced-components">A</a>
+                    <a class="rds-indexer__letter rds-indexer__letter--truncated" href="#advanced-components" aria-label="Skipped letters"></a>
+                    <a class="rds-indexer__letter" href="#advanced-components" aria-current="true">M</a>
+                    <a class="rds-indexer__letter" href="#advanced-components">P</a>
+                    <a class="rds-indexer__letter" href="#advanced-components" aria-disabled="true">S</a>
+                    <a class="rds-indexer__letter" href="#advanced-components">#</a>
+                  </nav>
+                </section>
+              </div>
+
+              <div class="theme-preview" data-theme="dark">
+                <div class="rds-body-sm rds-semibold">Dark theme</div>
+                <section class="rds-welcome-banner" aria-labelledby="dark-welcome-title">
+                  <div class="rds-welcome-banner__content">
+                    <p class="rds-welcome-banner__eyebrow">Service workspace</p>
+                    <h3 class="rds-welcome-banner__title" id="dark-welcome-title">Night operations queue</h3>
+                    <p class="rds-welcome-banner__body">Monitor high-priority requests and keep cross-region handoffs moving.</p>
+                    <div class="rds-welcome-banner__actions">
+                      <button class="rds-button rds-button--cta" type="button">Review queue</button>
+                      <button class="rds-button rds-button--outline" type="button">Open reports</button>
+                    </div>
+                  </div>
+                  <aside class="rds-welcome-banner__aside" aria-label="Night operations summary">
+                    <div class="rds-welcome-banner__stat">
+                      <span class="rds-welcome-banner__stat-value">7</span>
+                      <span class="rds-welcome-banner__stat-label">Critical requests</span>
+                    </div>
+                  </aside>
+                </section>
+                <div class="component-grid">
+                  <section class="rds-smart-search" role="search" aria-label="Dark service search">
+                    <div class="rds-smart-search__bar">
+                      <span class="rds-smart-search__icon" aria-hidden="true">
+                        <svg class="rds-icon" viewBox="0 0 16 16">
+                          <path fill="currentColor" d="M7 2a5 5 0 1 0 3.16 8.88l2.48 2.48a.72.72 0 0 0 1.02-1.02l-2.48-2.48A5 5 0 0 0 7 2m0 1.5a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7"></path>
+                        </svg>
+                      </span>
+                      <input class="rds-smart-search__input" type="search" value="network" aria-label="Search dark requests">
+                      <button class="rds-button rds-button--sm rds-button--borderless" type="button">Clear</button>
+                    </div>
+                    <div class="rds-smart-search__filters" aria-label="Applied filters">
+                      <span class="rds-smart-search__filter">Region <span class="rds-smart-search__filter-value">West</span></span>
+                    </div>
+                    <div class="rds-smart-search__results" role="listbox" aria-label="Dark search suggestions">
+                      <a class="rds-smart-search__result" href="#advanced-components" role="option">
+                        <span>
+                          <span class="rds-smart-search__result-title">Network latency in branch office</span>
+                          <span class="rds-smart-search__result-meta">SR-1091 - Infrastructure - Updated 12 minutes ago</span>
+                        </span>
+                        <span class="rds-badge rds-badge--danger">Critical</span>
+                      </a>
+                    </div>
+                  </section>
+                  <article class="rds-item-overview">
+                    <header class="rds-item-overview__header">
+                      <span class="rds-item-overview__icon" aria-hidden="true">
+                        <svg class="rds-icon" viewBox="0 0 16 16">
+                          <path fill="currentColor" d="M3.5 2.5A1.5 1.5 0 0 0 2 4v8a1.5 1.5 0 0 0 1.5 1.5h9A1.5 1.5 0 0 0 14 12V4a1.5 1.5 0 0 0-1.5-1.5zm0 1.5h9v8h-9zM5 5.5h6v1H5zm0 2h4v1H5zm0 2h5v1H5z"></path>
+                        </svg>
+                      </span>
+                      <div>
+                        <h3 class="rds-item-overview__title">SR-1091 Network latency</h3>
+                        <p class="rds-item-overview__subtitle">Infrastructure request assigned to night operations</p>
+                      </div>
+                    </header>
+                    <dl class="rds-item-overview__summary">
+                      <div class="rds-item-overview__metric">
+                        <dt class="rds-item-overview__label">Status</dt>
+                        <dd class="rds-item-overview__value">Critical</dd>
+                      </div>
+                      <div class="rds-item-overview__metric">
+                        <dt class="rds-item-overview__label">Owner</dt>
+                        <dd class="rds-item-overview__value">Riley Shah</dd>
+                      </div>
+                    </dl>
+                  </article>
+                </div>
+                <div class="component-grid component-grid--stacked">
+                  <section class="rds-data-viz rds-data-viz--textured" aria-labelledby="dark-data-viz-title">
+                    <header class="rds-data-viz__header">
+                      <div>
+                        <h3 class="rds-data-viz__title" id="dark-data-viz-title">Night queue volume</h3>
+                        <p class="rds-data-viz__meta">Critical requests across active regions</p>
+                      </div>
+                      <div class="rds-data-viz__legend" aria-label="Dark chart legend">
+                        <span class="rds-data-viz__legend-item">
+                          <span class="rds-data-viz__legend-swatch" aria-hidden="true"></span>
+                          Open
+                        </span>
+                        <span class="rds-data-viz__legend-item">
+                          <span class="rds-data-viz__legend-swatch rds-data-viz__legend-swatch--secondary" aria-hidden="true"></span>
+                          Critical
+                        </span>
+                      </div>
+                    </header>
+                    <div class="rds-data-viz__plot" role="img" aria-label="Dark bar chart showing night queue volume">
+                      <span class="rds-data-viz__bar" style="--rds-data-viz-value: 36%">Mon</span>
+                      <span class="rds-data-viz__bar rds-data-viz__bar--secondary" style="--rds-data-viz-value: 52%">Tue</span>
+                      <span class="rds-data-viz__bar" style="--rds-data-viz-value: 44%">Wed</span>
+                      <span class="rds-data-viz__bar" style="--rds-data-viz-value: 68%">Thu</span>
+                      <span class="rds-data-viz__bar rds-data-viz__bar--secondary" style="--rds-data-viz-value: 76%">Fri</span>
+                      <span class="rds-data-viz__bar" style="--rds-data-viz-value: 58%">Sat</span>
+                      <span class="rds-data-viz__bar" style="--rds-data-viz-value: 42%">Sun</span>
+                    </div>
+                  </section>
+                  <section class="rds-collection-detail" aria-label="Dark collection detail">
+                    <div class="rds-collection-detail__list" role="listbox" aria-label="Night requests">
+                      <div class="rds-collection-detail__list-header">
+                        <h3 class="rds-collection-detail__title">Critical queue</h3>
+                        <p class="rds-collection-detail__meta">2 selected handoffs</p>
+                      </div>
+                      <button class="rds-collection-detail__item" type="button" role="option" aria-selected="true">
+                        <span class="rds-collection-detail__item-title">SR-1091 Network latency</span>
+                        <span class="rds-collection-detail__item-meta">Infrastructure - Critical</span>
+                      </button>
+                      <button class="rds-collection-detail__item" type="button" role="option" aria-selected="false">
+                        <span class="rds-collection-detail__item-title">SR-1112 Backup failed</span>
+                        <span class="rds-collection-detail__item-meta">Database - Open</span>
+                      </button>
+                    </div>
+                    <article class="rds-collection-detail__panel">
+                      <header class="rds-collection-detail__header">
+                        <div>
+                          <h3 class="rds-collection-detail__title">Network latency</h3>
+                          <p class="rds-collection-detail__meta">Night operations handoff</p>
+                        </div>
+                        <span class="rds-badge rds-badge--danger">Critical</span>
+                      </header>
+                      <dl class="rds-collection-detail__summary">
+                        <div class="rds-collection-detail__field">
+                          <dt class="rds-collection-detail__label">Owner</dt>
+                          <dd class="rds-collection-detail__value">Riley Shah</dd>
+                        </div>
+                        <div class="rds-collection-detail__field">
+                          <dt class="rds-collection-detail__label">Region</dt>
+                          <dd class="rds-collection-detail__value">West</dd>
+                        </div>
+                      </dl>
+                    </article>
+                  </section>
+                  <section class="rds-info-organizer" aria-label="Dark information organizer">
+                    <nav class="rds-info-organizer__nav" aria-label="Night profile sections">
+                      <a class="rds-info-organizer__nav-link" href="#advanced-components" aria-current="page">Summary</a>
+                      <a class="rds-info-organizer__nav-link" href="#advanced-components">Runbook</a>
+                      <a class="rds-info-organizer__nav-link" href="#advanced-components">Contacts</a>
+                    </nav>
+                    <div class="rds-info-organizer__content">
+                      <section class="rds-info-organizer__section">
+                        <div>
+                          <h3 class="rds-info-organizer__title">Night operations</h3>
+                          <p class="rds-info-organizer__meta">Regional coverage and escalation contacts</p>
+                        </div>
+                        <div class="rds-info-organizer__grid">
+                          <div class="rds-info-organizer__tile">
+                            <span class="rds-info-organizer__tile-label">Coverage</span>
+                            <span class="rds-info-organizer__tile-value">24x7</span>
+                          </div>
+                          <div class="rds-info-organizer__tile">
+                            <span class="rds-info-organizer__tile-label">Escalations</span>
+                            <span class="rds-info-organizer__tile-value">7</span>
+                          </div>
+                        </div>
+                      </section>
+                    </div>
+                  </section>
+                </div>
+                <div class="component-grid">
+                  <section class="rds-calendar" aria-label="Dark team schedule">
+                    <header class="rds-calendar__header">
+                      <div>
+                        <p class="rds-calendar__eyebrow">Calendar</p>
+                        <h3 class="rds-calendar__title">Night shift</h3>
+                      </div>
+                      <div class="rds-calendar__actions">
+                        <button class="rds-button rds-button--sm rds-button--borderless" type="button">Today</button>
+                        <button class="rds-button rds-button--sm rds-toggle-button" type="button" aria-pressed="true">List</button>
+                      </div>
+                    </header>
+                    <div class="rds-calendar__grid" role="grid" aria-label="Night shift schedule">
+                      <span class="rds-calendar__weekday">Sun</span>
+                      <span class="rds-calendar__weekday">Mon</span>
+                      <span class="rds-calendar__weekday">Tue</span>
+                      <span class="rds-calendar__weekday">Wed</span>
+                      <span class="rds-calendar__weekday">Thu</span>
+                      <span class="rds-calendar__weekday">Fri</span>
+                      <span class="rds-calendar__weekday">Sat</span>
+                      <div class="rds-calendar__day">24</div>
+                      <div class="rds-calendar__day rds-calendar__day--selected">
+                        <span class="rds-calendar__date">25</span>
+                        <span class="rds-calendar__event rds-calendar__event--warning">Critical review</span>
+                      </div>
+                      <div class="rds-calendar__day">26</div>
+                      <div class="rds-calendar__day">27</div>
+                      <div class="rds-calendar__day">28</div>
+                      <div class="rds-calendar__day">29</div>
+                      <div class="rds-calendar__day">30</div>
+                    </div>
+                  </section>
+                  <div class="rds-gauge">
+                    <div class="rds-gauge__header">
+                      <div>
+                        <p class="rds-gauge__label">Resolution health</p>
+                        <h3 class="rds-gauge__value">82%</h3>
+                      </div>
+                      <div class="rds-meter-circle" style="--rds-meter-circle-value: 82%" aria-label="82 percent complete">
+                        <span class="rds-meter-circle__value">82%</span>
+                      </div>
+                    </div>
+                    <div class="rds-meter-bar" aria-label="Resolution health 82 percent">
+                      <span class="rds-meter-bar__fill" style="width: 82%"></span>
+                    </div>
+                  </div>
+                  <article class="rds-scoreboard-card" aria-selected="true" aria-labelledby="dark-scoreboard-title">
+                    <header class="rds-scoreboard-card__header">
+                      <div>
+                        <p class="rds-scoreboard-card__label">Critical requests</p>
+                        <h3 class="rds-scoreboard-card__value" id="dark-scoreboard-title">7</h3>
+                      </div>
+                      <span class="rds-scoreboard-card__trend rds-scoreboard-card__trend--danger">+3</span>
+                    </header>
+                    <div class="rds-scoreboard-card__chart" aria-hidden="true">
+                      <span style="height: 36%"></span>
+                      <span style="height: 44%"></span>
+                      <span style="height: 38%"></span>
+                      <span style="height: 56%"></span>
+                      <span style="height: 78%"></span>
+                      <span style="height: 70%"></span>
+                    </div>
+                    <p class="rds-scoreboard-card__meta">Selected metric with chart enabled</p>
+                  </article>
+                </div>
+                <div class="component-grid">
+                  <article class="rds-hierarchy-card rds-hierarchy-card--compact" aria-labelledby="dark-hierarchy-title">
+                    <header class="rds-hierarchy-card__header">
+                      <div>
+                        <h3 class="rds-hierarchy-card__title" id="dark-hierarchy-title">Night escalation tree</h3>
+                        <p class="rds-hierarchy-card__meta">Active leads and coverage depth</p>
+                      </div>
+                      <span class="rds-badge rds-badge--danger">Critical</span>
+                    </header>
+                    <ul class="rds-hierarchy-card__tree" aria-label="Night escalation hierarchy">
+                      <li class="rds-hierarchy-card__node" aria-selected="true">
+                        <span class="rds-hierarchy-card__avatar" aria-hidden="true">JL</span>
+                        <span>
+                          <span class="rds-hierarchy-card__name">Jordan Lee</span>
+                          <span class="rds-hierarchy-card__role">Primary escalation owner</span>
+                        </span>
+                        <span class="rds-hierarchy-card__count">2 teams</span>
+                      </li>
+                      <li class="rds-hierarchy-card__node rds-hierarchy-card__node--child">
+                        <span class="rds-hierarchy-card__avatar" aria-hidden="true">RS</span>
+                        <span>
+                          <span class="rds-hierarchy-card__name">Riley Shah</span>
+                          <span class="rds-hierarchy-card__role">Infrastructure lead</span>
+                        </span>
+                        <span class="rds-hierarchy-card__count">7 SRs</span>
+                      </li>
+                    </ul>
+                  </article>
+                  <section class="rds-indexer rds-indexer--compact" aria-labelledby="dark-indexer-title">
+                    <header class="rds-indexer__header">
+                      <div>
+                        <h3 class="rds-indexer__title" id="dark-indexer-title">On-call index</h3>
+                        <p class="rds-indexer__meta">Night contacts by name</p>
+                      </div>
+                    </header>
+                    <ul class="rds-indexer__list" aria-label="Dark indexed contacts">
+                      <li class="rds-indexer__item" tabindex="0" aria-selected="true">
+                        <span class="rds-indexer__avatar" aria-hidden="true">R</span>
+                        <span>
+                          <span class="rds-indexer__name">Riley Shah</span>
+                          <span class="rds-indexer__detail">Infrastructure on call</span>
+                        </span>
+                        <span class="rds-badge rds-badge--danger">Now</span>
+                      </li>
+                      <li class="rds-indexer__item" tabindex="0">
+                        <span class="rds-indexer__avatar" aria-hidden="true">S</span>
+                        <span>
+                          <span class="rds-indexer__name">Sam Carter</span>
+                          <span class="rds-indexer__detail">Database backup</span>
+                        </span>
+                        <span class="rds-badge">Next</span>
+                      </li>
+                    </ul>
+                    <nav class="rds-indexer__rail" aria-label="Dark contact index">
+                      <a class="rds-indexer__letter" href="#advanced-components">J</a>
+                      <a class="rds-indexer__letter" href="#advanced-components" aria-current="true">R</a>
+                      <a class="rds-indexer__letter" href="#advanced-components">S</a>
+                    </nav>
+                  </section>
+                </div>
+                <div class="component-grid">
+                  <section class="rds-conveyor rds-conveyor--compact" aria-labelledby="dark-conveyor-title">
+                    <header class="rds-conveyor__header">
+                      <div>
+                        <h3 class="rds-conveyor__title" id="dark-conveyor-title">Incident conveyor</h3>
+                        <p class="rds-conveyor__meta">Active handoffs across the night workflow</p>
+                      </div>
+                    </header>
+                    <div class="rds-conveyor__track" aria-label="Dark incident workflow">
+                      <article class="rds-conveyor__item" tabindex="0" aria-selected="true">
+                        <div>
+                          <h4 class="rds-conveyor__item-title">Investigate</h4>
+                          <p class="rds-conveyor__item-meta">4 critical requests</p>
+                        </div>
+                        <div class="rds-conveyor__progress" aria-hidden="true">
+                          <span class="rds-conveyor__progress-fill" style="--rds-conveyor-progress: 70%"></span>
+                        </div>
+                      </article>
+                      <article class="rds-conveyor__item" tabindex="0">
+                        <div>
+                          <h4 class="rds-conveyor__item-title">Handoff</h4>
+                          <p class="rds-conveyor__item-meta">2 queued updates</p>
+                        </div>
+                        <div class="rds-conveyor__progress" aria-hidden="true">
+                          <span class="rds-conveyor__progress-fill" style="--rds-conveyor-progress: 45%"></span>
+                        </div>
+                      </article>
+                    </div>
+                  </section>
+                  <section class="rds-film-strip rds-film-strip--compact" aria-labelledby="dark-film-strip-title">
+                    <header class="rds-film-strip__header">
+                      <div>
+                        <h3 class="rds-film-strip__title" id="dark-film-strip-title">Evidence strip</h3>
+                        <p class="rds-film-strip__meta">Recent incident artifacts</p>
+                      </div>
+                    </header>
+                    <div class="rds-film-strip__track" aria-label="Dark evidence strip">
+                      <article class="rds-film-strip__frame" tabindex="0" aria-current="true">
+                        <div class="rds-film-strip__preview rds-film-strip__preview--texture" aria-hidden="true">A</div>
+                        <div class="rds-film-strip__caption">
+                          <span class="rds-film-strip__label">Latency chart</span>
+                          <span class="rds-film-strip__meta">12 min ago</span>
+                        </div>
+                      </article>
+                      <article class="rds-film-strip__frame" tabindex="0">
+                        <div class="rds-film-strip__preview" aria-hidden="true">B</div>
+                        <div class="rds-film-strip__caption">
+                          <span class="rds-film-strip__label">Router log</span>
+                          <span class="rds-film-strip__meta">Attached</span>
+                        </div>
+                      </article>
+                    </div>
+                  </section>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="section" id="asset-patterns">
+            <div class="section__header">
+              <div>
+                <h2 class="rds-heading-sm">Asset Patterns</h2>
+              </div>
+              <p class="rds-body-sm">Downloaded Figma assets can be applied as header textures, avatar backgrounds, and quiet bottom bands above page footers.</p>
+            </div>
+
+            <div class="component-stack">
+              <div class="rds-header-strip rds-header-strip--color" aria-hidden="true"></div>
+              <header class="rds-page-header rds-page-header--compact rds-page-header--texture-1">
+                <div class="rds-page-header__content">
+                  <p class="rds-page-header__eyebrow">Texture 1</p>
+                  <h3 class="rds-page-header__title">Customer workspace</h3>
+                  <p class="rds-page-header__body">A light Redwood header using the exported Texture 1 asset.</p>
+                </div>
+              </header>
+
+              <div class="component-grid">
+                <header class="rds-page-header rds-page-header--compact rds-page-header--texture-2">
+                  <div class="rds-page-header__content">
+                    <p class="rds-page-header__eyebrow">Texture 2</p>
+                    <h3 class="rds-page-header__title">Analytics overview</h3>
+                    <p class="rds-page-header__body">A denser texture option for metric-heavy pages.</p>
+                  </div>
+                </header>
+                <header class="rds-page-header rds-page-header--compact rds-page-header--texture-3">
+                  <div class="rds-page-header__content">
+                    <p class="rds-page-header__eyebrow">Texture 3</p>
+                    <h3 class="rds-page-header__title">Service journey</h3>
+                    <p class="rds-page-header__body">An alternate exported design texture for workspace headers.</p>
+                  </div>
+                </header>
+              </div>
+
+              <div class="component-grid">
+                <header class="rds-page-header rds-page-header--compact rds-page-header--texture-4">
+                  <div class="rds-page-header__content">
+                    <p class="rds-page-header__eyebrow">Texture 4</p>
+                    <h3 class="rds-page-header__title">Queue planning</h3>
+                    <p class="rds-page-header__body">A soft header texture for planning and detail pages.</p>
+                  </div>
+                </header>
+                <header class="rds-page-header rds-page-header--compact rds-page-header--texture-5">
+                  <div class="rds-page-header__content">
+                    <p class="rds-page-header__eyebrow">Texture 5</p>
+                    <h3 class="rds-page-header__title">Team coverage</h3>
+                    <p class="rds-page-header__body">A compact texture treatment for operational subpages.</p>
+                  </div>
+                </header>
+              </div>
+
+              <div class="component-grid">
+                <header class="rds-page-header rds-page-header--compact rds-page-header--texture-6">
+                  <div class="rds-page-header__content">
+                    <p class="rds-page-header__eyebrow">Texture 6</p>
+                    <h3 class="rds-page-header__title">Resolution flow</h3>
+                    <p class="rds-page-header__body">A brighter exported header texture for empty or welcome states.</p>
+                  </div>
+                </header>
+                <header class="rds-page-header rds-page-header--compact rds-page-header--theme-dark" data-theme="dark">
+                  <div class="rds-page-header__content">
+                    <p class="rds-page-header__eyebrow">Theme Dark</p>
+                    <h3 class="rds-page-header__title">Night operations</h3>
+                    <p class="rds-page-header__body">A dark texture variant for high-contrast workspaces.</p>
+                  </div>
+                </header>
+              </div>
+
+              <div class="component-grid">
+                <section class="rds-texture-band rds-texture-band--light" aria-labelledby="asset-band-light-title">
+                  <div class="rds-texture-band__content">
+                    <h3 class="rds-texture-band__title" id="asset-band-light-title">Footer-adjacent light band</h3>
+                    <p class="rds-texture-band__body">Use this above a footer or final page action area when a white section needs Redwood texture without becoming a hero.</p>
+                  </div>
+                </section>
+                <section class="rds-texture-band rds-texture-band--light-alt" aria-labelledby="asset-band-alt-title">
+                  <div class="rds-texture-band__content">
+                    <h3 class="rds-texture-band__title" id="asset-band-alt-title">Alternate light band</h3>
+                    <p class="rds-texture-band__body">A second light background option for quieter white page endings.</p>
+                  </div>
+                </section>
+              </div>
+
+              <section class="rds-texture-band rds-texture-band--split" aria-labelledby="asset-band-split-title">
+                <div class="rds-texture-band__content">
+                  <h3 class="rds-texture-band__title" id="asset-band-split-title">Pre-footer background treatment</h3>
+                  <p class="rds-texture-band__body">This pattern keeps content readable while placing the downloaded background along the lower edge of a white page section.</p>
+                </div>
+              </section>
+
+              <section class="rds-texture-band rds-texture-band--patterns" aria-labelledby="asset-band-patterns-title">
+                <div class="rds-texture-band__content">
+                  <h3 class="rds-texture-band__title" id="asset-band-patterns-title">Foundation bottom pattern</h3>
+                  <p class="rds-texture-band__body">This mirrors the Colors page footer treatment with the left and right pattern exports anchored to the lower corners.</p>
+                </div>
+              </section>
+
+              <div class="avatar-row">
+                <span class="rds-avatar rds-avatar--lg rds-avatar--gray">G</span>
+                <span class="rds-avatar rds-avatar--lg rds-avatar--green">G</span>
+                <span class="rds-avatar rds-avatar--lg rds-avatar--lilac">L</span>
+                <span class="rds-avatar rds-avatar--lg rds-avatar--pink">P</span>
+                <span class="rds-avatar rds-avatar--lg rds-avatar--purple">P</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="section" id="usage">
+            <div class="section__header">
+              <div>
+                <h2 class="rds-heading-sm">Usage</h2>
+              </div>
+              <p class="rds-body-sm">Import the CSS layers in order, then compose classes in plain HTML.</p>
+            </div>
+
+            <pre class="code-block"><code>&lt;link rel="stylesheet" href="css/fonts.css"&gt;
+&lt;link rel="stylesheet" href="css/tokens.css"&gt;
+&lt;link rel="stylesheet" href="css/typography.css"&gt;
+&lt;link rel="stylesheet" href="css/effects.css"&gt;
+&lt;link rel="stylesheet" href="css/components.css"&gt;
+
+&lt;button class="rds-button rds-button--cta"&gt;Create&lt;/button&gt;
+&lt;button class="rds-button rds-button--icon-only" aria-label="Search"&gt;...&lt;/button&gt;</code></pre>
+
+            <pre class="code-block"><code>&lt;!-- Simple copy-based install --&gt;
+&lt;link rel="stylesheet" href="css/rds.css"&gt;
+&lt;script src="js/components.js" defer&gt;&lt;/script&gt;</code></pre>
+          </section>
+        </div>
+      </main>
+    </div>
+    <script src="js/components.js"></script>
+  </body>
+</html>

@@ -1,0 +1,43 @@
+<div class="rds-table-wrap">
+  <table class="rds-table">
+    <thead>
+      <tr>
+        <th scope="col">
+          <span class="rds-table__header-action">
+            Request
+            <svg class="rds-icon rds-table__sort" viewBox="0 0 16 16" aria-hidden="true">
+              <path fill="currentColor" d="M5.25 2.5 2.5 5.25l1.06 1.06 1-1V13h1.5V5.31l1 1 1.06-1.06zm5.5 11 2.75-2.75-1.06-1.06-1 1V3h-1.5v7.69l-1-1-1.06 1.06z"></path>
+            </svg>
+          </span>
+        </th>
+        <th scope="col">Owner</th>
+        <th scope="col">Status</th>
+        <th class="rds-table__cell--numeric" scope="col">Age</th>
+        <th class="rds-table__cell--actions" scope="col">Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr aria-selected="true">
+        <td><a class="rds-table__link" href="#">SR-1048</a></td>
+        <td>Jordan Lee</td>
+        <td><span class="rds-badge rds-badge--warning">Pending</span></td>
+        <td class="rds-table__cell--numeric">2d</td>
+        <td class="rds-table__cell--actions"><button class="rds-button rds-button--xs rds-button--borderless">Open</button></td>
+      </tr>
+      <tr>
+        <td><a class="rds-table__link" href="#">SR-1049</a></td>
+        <td>Alex Morgan</td>
+        <td><span class="rds-badge rds-badge--info">Open</span></td>
+        <td class="rds-table__cell--numeric">4h</td>
+        <td class="rds-table__cell--actions"><button class="rds-button rds-button--xs rds-button--borderless">Open</button></td>
+      </tr>
+      <tr aria-disabled="true">
+        <td>SR-1050</td>
+        <td>Riley Shah</td>
+        <td><span class="rds-badge">Archived</span></td>
+        <td class="rds-table__cell--numeric">9d</td>
+        <td class="rds-table__cell--actions"><button class="rds-button rds-button--xs rds-button--borderless" disabled>Open</button></td>
+      </tr>
+    </tbody>
+  </table>
+</div>

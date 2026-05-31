@@ -1,0 +1,52 @@
+<section class="rds-conveyor rds-conveyor--compact" aria-labelledby="conveyor-title">
+  <header class="rds-conveyor__header">
+    <div>
+      <h3 class="rds-conveyor__title" id="conveyor-title">Service workflow</h3>
+      <p class="rds-conveyor__meta">Cards and chips with Redwood conveyor controls.</p>
+    </div>
+  </header>
+  <div class="rds-conveyor__viewport">
+    <button class="rds-conveyor-control" type="button" aria-label="Previous">&#8249;</button>
+    <div class="rds-conveyor__track" aria-label="Workflow stages">
+      <article class="rds-conveyor__item" tabindex="0" aria-selected="true">
+        <div>
+          <h4 class="rds-conveyor__item-title">Triage</h4>
+          <p class="rds-conveyor__item-meta">14 requests assigned</p>
+        </div>
+        <div class="rds-conveyor__progress" aria-hidden="true">
+          <span class="rds-conveyor__progress-fill" style="--rds-conveyor-progress: 82%"></span>
+        </div>
+      </article>
+      <article class="rds-conveyor__item" tabindex="0">
+        <div>
+          <h4 class="rds-conveyor__item-title">Diagnosis</h4>
+          <p class="rds-conveyor__item-meta">9 requests active</p>
+        </div>
+        <div class="rds-conveyor__progress" aria-hidden="true">
+          <span class="rds-conveyor__progress-fill" style="--rds-conveyor-progress: 56%"></span>
+        </div>
+      </article>
+      <article class="rds-conveyor__item" aria-disabled="true">
+        <div>
+          <h4 class="rds-conveyor__item-title">Closed</h4>
+          <p class="rds-conveyor__item-meta">No requests in this stage</p>
+        </div>
+        <div class="rds-conveyor__progress" aria-hidden="true">
+          <span class="rds-conveyor__progress-fill" style="--rds-conveyor-progress: 0%"></span>
+        </div>
+      </article>
+    </div>
+    <button class="rds-conveyor-control" type="button" aria-label="Next">&#8250;</button>
+  </div>
+  <div class="rds-conveyor__viewport">
+    <button class="rds-conveyor-control" type="button" aria-label="Previous filters">&#8249;</button>
+    <div class="rds-conveyor__chip-row" aria-label="Scrollable filters">
+      <span class="rds-chip rds-chip--smart">Value</span>
+      <span class="rds-chip rds-chip--smart">Value</span>
+      <span class="rds-chip rds-chip--smart">Value</span>
+      <span class="rds-chip rds-chip--smart">Value</span>
+      <span class="rds-chip rds-chip--smart">Value</span>
+    </div>
+    <button class="rds-conveyor-control" type="button" aria-label="Next filters">&#8250;</button>
+  </div>
+</section>

@@ -1,0 +1,36 @@
+<label class="rds-field">
+  <span class="rds-label">Name <span class="rds-required" aria-hidden="true">*</span></span>
+  <input class="rds-input" type="text" placeholder="Enter a name" required>
+  <span class="rds-helper-text">Use the display name customers will see.</span>
+</label>
+
+<label class="rds-field rds-field--error">
+  <span class="rds-label">Email</span>
+  <input class="rds-input" type="email" value="not-valid" aria-invalid="true">
+  <span class="rds-helper-text">Enter a valid email address.</span>
+</label>
+
+<label class="rds-field">
+  <span class="rds-label">Description</span>
+  <textarea class="rds-textarea" placeholder="Add details"></textarea>
+</label>
+
+<label class="rds-field">
+  <span class="rds-label">Status</span>
+  <details class="rds-selector" data-value="open">
+    <summary class="rds-selector__summary" aria-haspopup="listbox">Open</summary>
+    <div class="rds-selector__menu" role="listbox" aria-label="Status">
+      <button class="rds-selector__option" type="button" role="option" data-value="open" aria-selected="true">Open</button>
+      <button class="rds-selector__option" type="button" role="option" data-value="pending" aria-selected="false">Pending</button>
+      <button class="rds-selector__option" type="button" role="option" data-value="resolved" aria-selected="false">Resolved</button>
+    </div>
+  </details>
+</label>
+
+<label class="rds-field">
+  <span class="rds-label">Attachment</span>
+  <span class="rds-file-picker">
+    <input class="rds-file-picker__input" type="file">
+    <span class="rds-helper-text">PDF, PNG, or JPG up to 10 MB.</span>
+  </span>
+</label>

@@ -1,0 +1,15 @@
+{
+  "name": "@local/redwood-inspired-html-css-kit",
+  "version": "0.1.0",
+  "description": "Unofficial simplified HTML/CSS kit inspired by Oracle Redwood patterns for copy-based reuse.",
+  "private": true,
+  "type": "module",
+  "files": [
+    "README.md",
+    "index.html",
+    "assets",
+    "css",
+    "js",
+    "components"
+  ]
+}

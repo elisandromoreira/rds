@@ -1,0 +1,41 @@
+<section class="rds-data-viz rds-data-viz--textured" aria-labelledby="requests-chart-title">
+  <header class="rds-data-viz__header">
+    <div>
+      <h3 class="rds-data-viz__title" id="requests-chart-title">Requests by day</h3>
+      <p class="rds-data-viz__meta">Last seven days across service queues</p>
+    </div>
+    <div class="rds-data-viz__legend" aria-label="Chart legend">
+      <span class="rds-data-viz__legend-item">
+        <span class="rds-data-viz__legend-swatch" aria-hidden="true"></span>
+        Open
+      </span>
+      <span class="rds-data-viz__legend-item">
+        <span class="rds-data-viz__legend-swatch rds-data-viz__legend-swatch--secondary" aria-hidden="true"></span>
+        Escalated
+      </span>
+    </div>
+  </header>
+  <div class="rds-data-viz__plot" role="img" aria-label="Bar chart showing request volume from Monday to Sunday">
+    <span class="rds-data-viz__bar" style="--rds-data-viz-value: 44%">Mon</span>
+    <span class="rds-data-viz__bar" style="--rds-data-viz-value: 62%">Tue</span>
+    <span class="rds-data-viz__bar rds-data-viz__bar--secondary" style="--rds-data-viz-value: 38%">Wed</span>
+    <span class="rds-data-viz__bar" style="--rds-data-viz-value: 74%">Thu</span>
+    <span class="rds-data-viz__bar" style="--rds-data-viz-value: 58%">Fri</span>
+    <span class="rds-data-viz__bar rds-data-viz__bar--secondary" style="--rds-data-viz-value: 82%">Sat</span>
+    <span class="rds-data-viz__bar" style="--rds-data-viz-value: 48%">Sun</span>
+  </div>
+  <dl class="rds-data-viz__summary">
+    <div class="rds-data-viz__metric">
+      <dt class="rds-data-viz__metric-label">Open requests</dt>
+      <dd class="rds-data-viz__metric-value">428</dd>
+    </div>
+    <div class="rds-data-viz__metric">
+      <dt class="rds-data-viz__metric-label">Escalations</dt>
+      <dd class="rds-data-viz__metric-value">37</dd>
+    </div>
+    <div class="rds-data-viz__metric">
+      <dt class="rds-data-viz__metric-label">Median response</dt>
+      <dd class="rds-data-viz__metric-value">18m</dd>
+    </div>
+  </dl>
+</section>
